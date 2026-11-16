@@ -4,6 +4,17 @@ import React from "react";
 
 const blogPostsFr = [
   {
+    slug: "excursion-selman-marrakech-casa-lalla-takerkoust",
+    title:
+      "Séjour au Selman Marrakech ? L'Excursion Parfaite au Bord du Lac",
+    excerpt:
+      "Vous séjournez au Selman Marrakech ? Suivez la route d'Amizmiz pour un déjeuner les pieds dans l'eau et un day pass au bord du lac à Casa Lalla Takerkoust.",
+    image: "/images/restaurant-casa-lalla-takerkoust-terrace-lake-view.webp",
+    alt: "Excursion à Casa Lalla Takerkoust depuis le Selman Marrakech avec vue sur le lac Lalla Takerkoust",
+    badge: "Excursion",
+    readTime: "8 min de lecture",
+  },
+  {
     slug: "camp-de-luxe-agafay-vs-hotel-rural-casa-lalla-takerkoust",
     title:
       "Camp de Luxe Agafay ou Hôtel Rural Casa Lalla Takerkoust : Où Dormir ?",

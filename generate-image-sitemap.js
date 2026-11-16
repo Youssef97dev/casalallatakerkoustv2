@@ -19,9 +19,33 @@ const sitePages = [
   // --- ENGLISH PAGES ---
   {
     pageUrl: "/gallery/",
-    lastmod: "2026-07-20",
+    lastmod: "2026-11-16",
     priority: "1.0",
     images: [
+      {
+        image:
+          "/images/artisan-cocktail-bar-lalla-takerkoust-selman-day-trip.webp",
+        alt: "Artisanal wooden cocktail bar at Casa Lalla Takerkoust, a chic afternoon stop during a day trip from Selman Marrakech",
+        title: "Afternoon Cocktails at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/mediterranean-restaurant-marrakech-day-pass-selman-guests.webp",
+        alt: "Beautifully set round table under Moroccan lanterns at Casa Lalla Takerkoust, waiting for Selman Marrakech day-trip guests",
+        title: "Mediterranean Lunch for Selman Guests",
+      },
+      {
+        image:
+          "/images/luxury-lake-view-dining-room-excursion-from-selman.webp",
+        alt: "Luxury indoor dining room with panoramic lake views at Casa Lalla Takerkoust, an easy drive from Selman Marrakech",
+        title: "Lake View Dining at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/waterfront-terrace-lunch-amizmiz-road-selman-marrakech.webp",
+        alt: "Covered waterfront dining terrace at Casa Lalla Takerkoust, located straight down the Amizmiz road from Selman Marrakech",
+        title: "Waterfront Terrace Lunch on Amizmiz Road",
+      },
       {
         image:
           "/images/restaurant-casa-lalla-takerkoust-terrace-lake-view.webp",
@@ -677,6 +701,46 @@ const sitePages = [
         alt: "Relaxing swimming pool and courtyard area with lounge chairs at Casalalla Hotel Rural in Lalla Takerkoust",
         title:
           "Swimming Pool and Courtyard at Casalalla Hotel Rural Lalla Takerkoust",
+      },
+    ],
+  },
+  {
+    pageUrl: "/blog/selman-marrakech-day-trip-casa-lalla-takerkoust/",
+    lastmod: "2026-11-16",
+    priority: "0.8",
+    images: [
+      {
+        image:
+          "/images/elegant-dining-room-lake-lalla-takerkoust-selman-excursion.webp",
+        alt: "Elegant dining room with Moroccan lanterns at Casa Lalla Takerkoust, a popular luxury excursion for guests of Selman Marrakech",
+        title: "Luxury Dining Excursion from Selman Marrakech",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-architecture-amizmiz-road-selman.webp",
+        alt: "Natural wood and white architecture at Casa Lalla Takerkoust, an easy nature escape straight down the road from Selman Marrakech",
+        title: "Nature Escape Architecture on Amizmiz Road",
+      },
+      {
+        image:
+          "/images/sunny-terrace-restaurant-route-amizmiz-selman-marrakech.webp",
+        alt: "Sunlit outdoor dining terrace at Casa Lalla Takerkoust, located directly down the Route d'Amizmiz from Selman Marrakech",
+        title: "Sunny Terrace on the Amizmiz Road",
+      },
+      {
+        image: "/images/lakeside-lunch-table-day-trip-selman-marrakech.webp",
+        alt: "Rustic dining table setting at Casa Lalla Takerkoust, the perfect lakeside lunch during a day trip from Selman Marrakech",
+        title: "Lakeside Lunch Excursion from Selman Marrakech",
+      },
+      {
+        image: "/images/romantic-lake-lunch-getaway-from-selman-marrakech.webp",
+        alt: "A cozy, romantic lunch table in dappled sunlight at Casa Lalla Takerkoust, a peaceful getaway from Selman Marrakech",
+        title: "Romantic Lunch Getaway at the Lake",
+      },
+      {
+        image: "/images/outdoor-dining-oasis-day-trip-selman-marrakech.webp",
+        alt: "Aerial view of the outdoor dining oasis and palm trees at Casa Lalla Takerkoust, the perfect luxury day trip for guests of Selman Marrakech",
+        title: "Outdoor Dining Oasis Day Trip from Selman Marrakech",
       },
     ],
   },

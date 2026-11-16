@@ -1,5 +1,37 @@
 [
   {
+    "image": "/images/artisan-cocktail-bar-lalla-takerkoust-selman-day-trip.webp",
+    "altEn": "Artisanal wooden cocktail bar at Casa Lalla Takerkoust, a chic afternoon stop during a day trip from Selman Marrakech",
+    "titleEn": "Afternoon Cocktails at Casa Lalla Takerkoust",
+    "altFr": "Bar à cocktails artisanal en bois à Casa Lalla Takerkoust, une halte chic l'après-midi lors d'une excursion depuis le Selman Marrakech",
+    "titleFr": "Cocktails l'Après-midi à Casa Lalla Takerkoust",
+    "class": "object-center"
+  },
+  {
+    "image": "/images/mediterranean-restaurant-marrakech-day-pass-selman-guests.webp",
+    "altEn": "Beautifully set round table under Moroccan lanterns at Casa Lalla Takerkoust, waiting for Selman Marrakech day-trip guests",
+    "titleEn": "Mediterranean Lunch for Selman Guests",
+    "altFr": "Belle table ronde sous des lanternes marocaines à Casa Lalla Takerkoust, attendant les clients en excursion depuis le Selman Marrakech",
+    "titleFr": "Table Méditerranéenne pour les Clients du Selman",
+    "class": "object-center"
+  },
+  {
+    "image": "/images/luxury-lake-view-dining-room-excursion-from-selman.webp",
+    "altEn": "Luxury indoor dining room with panoramic lake views at Casa Lalla Takerkoust, an easy drive from Selman Marrakech",
+    "titleEn": "Lake View Dining at Casa Lalla Takerkoust",
+    "altFr": "Salle à manger intérieure de luxe avec vue panoramique sur le lac à Casa Lalla Takerkoust, facilement accessible en voiture depuis le Selman Marrakech",
+    "titleFr": "Dîner avec Vue sur le Lac à Casa Lalla Takerkoust",
+    "class": "object-center"
+  },
+  {
+    "image": "/images/waterfront-terrace-lunch-amizmiz-road-selman-marrakech.webp",
+    "altEn": "Covered waterfront dining terrace at Casa Lalla Takerkoust, located straight down the Amizmiz road from Selman Marrakech",
+    "titleEn": "Waterfront Terrace Lunch on Amizmiz Road",
+    "altFr": "Terrasse couverte au bord de l'eau à Casa Lalla Takerkoust, située au bout de la route d'Amizmiz depuis le Selman Marrakech",
+    "titleFr": "Déjeuner en Terrasse au Bord de l'Eau",
+    "class": "object-center"
+  },
+  {
     "image": "/images/restaurant-casa-lalla-takerkoust-terrace-lake-view.webp",
     "altEn": "Outdoor dining table on the terrace at Casa Lalla Takerkoust restaurant with panoramic views of Lake Takerkoust and the Atlas Mountains",
     "titleEn": "Restaurant Terrace & Lake View — Casa Lalla Takerkoust",

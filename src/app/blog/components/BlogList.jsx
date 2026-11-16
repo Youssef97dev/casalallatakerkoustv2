@@ -4,6 +4,17 @@ import React from "react";
 
 const blogPosts = [
   {
+    slug: "selman-marrakech-day-trip-casa-lalla-takerkoust",
+    title:
+      "Staying at Selman Marrakech? The Perfect Lakeside Day Trip",
+    excerpt:
+      "Guests at Selman Marrakech love our lakeside oasis. Drive straight down the Amizmiz road for a luxury day pass, waterfront lunch, and sunset at Casa Lalla Takerkoust.",
+    image: "/images/restaurant-casa-lalla-takerkoust-terrace-lake-view.webp",
+    alt: "Casa Lalla Takerkoust day trip from Selman Marrakech overlooking Lake Lalla Takerkoust",
+    badge: "Day Trip",
+    readTime: "8 min read",
+  },
+  {
     slug: "agafay-luxury-camp-vs-casa-lalla-takerkoust-rural-hotel",
     title:
       "Agafay Luxury Camp vs. Casa Lalla Takerkoust Rural Hotel: Where to Stay?",

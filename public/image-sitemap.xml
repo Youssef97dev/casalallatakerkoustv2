@@ -2,8 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://casalallatakerkoust.com/gallery/</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/artisan-cocktail-bar-lalla-takerkoust-selman-day-trip.webp</image:loc>
+      <image:caption>Artisanal wooden cocktail bar at Casa Lalla Takerkoust, a chic afternoon stop during a day trip from Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Afternoon Cocktails at Casa Lalla Takerkoust</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/mediterranean-restaurant-marrakech-day-pass-selman-guests.webp</image:loc>
+      <image:caption>Beautifully set round table under Moroccan lanterns at Casa Lalla Takerkoust, waiting for Selman Marrakech day-trip guests | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Mediterranean Lunch for Selman Guests</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/luxury-lake-view-dining-room-excursion-from-selman.webp</image:loc>
+      <image:caption>Luxury indoor dining room with panoramic lake views at Casa Lalla Takerkoust, an easy drive from Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Lake View Dining at Casa Lalla Takerkoust</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/waterfront-terrace-lunch-amizmiz-road-selman-marrakech.webp</image:loc>
+      <image:caption>Covered waterfront dining terrace at Casa Lalla Takerkoust, located straight down the Amizmiz road from Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Waterfront Terrace Lunch on Amizmiz Road</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
     <image:image>
       <image:loc>https://casalallatakerkoust.com/images/restaurant-casa-lalla-takerkoust-terrace-lake-view.webp</image:loc>
       <image:caption>Outdoor dining table on the terrace at Casa Lalla Takerkoust restaurant with panoramic views of Lake Takerkoust and the Atlas Mountains | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
@@ -724,6 +748,47 @@
       <image:loc>https://casalallatakerkoust.com/images/casalalla-hotel-rural-lalla-takerkoust-swimming-pool.webp</image:loc>
       <image:caption>Relaxing swimming pool and courtyard area with lounge chairs at Casalalla Hotel Rural in Lalla Takerkoust | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
       <image:title>Swimming Pool and Courtyard at Casalalla Hotel Rural Lalla Takerkoust</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casalallatakerkoust.com/blog/selman-marrakech-day-trip-casa-lalla-takerkoust/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/elegant-dining-room-lake-lalla-takerkoust-selman-excursion.webp</image:loc>
+      <image:caption>Elegant dining room with Moroccan lanterns at Casa Lalla Takerkoust, a popular luxury excursion for guests of Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Luxury Dining Excursion from Selman Marrakech</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/casa-lalla-takerkoust-architecture-amizmiz-road-selman.webp</image:loc>
+      <image:caption>Natural wood and white architecture at Casa Lalla Takerkoust, an easy nature escape straight down the road from Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Nature Escape Architecture on Amizmiz Road</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/sunny-terrace-restaurant-route-amizmiz-selman-marrakech.webp</image:loc>
+      <image:caption>Sunlit outdoor dining terrace at Casa Lalla Takerkoust, located directly down the Route d&apos;Amizmiz from Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Sunny Terrace on the Amizmiz Road</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/lakeside-lunch-table-day-trip-selman-marrakech.webp</image:loc>
+      <image:caption>Rustic dining table setting at Casa Lalla Takerkoust, the perfect lakeside lunch during a day trip from Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Lakeside Lunch Excursion from Selman Marrakech</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/romantic-lake-lunch-getaway-from-selman-marrakech.webp</image:loc>
+      <image:caption>A cozy, romantic lunch table in dappled sunlight at Casa Lalla Takerkoust, a peaceful getaway from Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Romantic Lunch Getaway at the Lake</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/outdoor-dining-oasis-day-trip-selman-marrakech.webp</image:loc>
+      <image:caption>Aerial view of the outdoor dining oasis and palm trees at Casa Lalla Takerkoust, the perfect luxury day trip for guests of Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Outdoor Dining Oasis Day Trip from Selman Marrakech</image:title>
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
   </url>
