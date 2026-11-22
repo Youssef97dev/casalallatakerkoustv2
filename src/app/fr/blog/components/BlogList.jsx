@@ -4,9 +4,20 @@ import React from "react";
 
 const blogPostsFr = [
   {
-    slug: "excursion-selman-marrakech-casa-lalla-takerkoust",
+    slug: "beldi-country-club-day-pass-vs-casa-lalla-takerkoust",
     title:
-      "Séjour au Selman Marrakech ? L'Excursion Parfaite au Bord du Lac",
+      "Day Pass Beldi Country Club vs Casa Lalla Takerkoust : Lequel Choisir ?",
+    excerpt:
+      "Vous hésitez entre le day pass du Beldi Country Club Marrakech et Casa Lalla Takerkoust ? Continuez sur la route du Barrage pour un déjeuner au bord du lac face à l'Atlas.",
+    image:
+      "/images/beldi-country-club-marrakech-sunset-drinks-casa-lalla-takerkoust-terrace.webp",
+    alt: "Comparatif Day Pass Beldi Country Club et Casa Lalla Takerkoust au bord du lac",
+    badge: "Day Pass & Déjeuner",
+    readTime: "9 min de lecture",
+  },
+  {
+    slug: "excursion-selman-marrakech-casa-lalla-takerkoust",
+    title: "Séjour au Selman Marrakech ? L'Excursion Parfaite au Bord du Lac",
     excerpt:
       "Vous séjournez au Selman Marrakech ? Suivez la route d'Amizmiz pour un déjeuner les pieds dans l'eau et un day pass au bord du lac à Casa Lalla Takerkoust.",
     image: "/images/restaurant-casa-lalla-takerkoust-terrace-lake-view.webp",
@@ -73,7 +84,10 @@ const blogPostsFr = [
 
 const BlogList = () => {
   return (
-    <section id="blogs" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 font-cormorant font-normal">
+    <section
+      id="blogs"
+      className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 font-cormorant font-normal"
+    >
       <div className="text-center mb-16">
         <span className="text-casa-scarlet uppercase tracking-[0.25em] text-xs sm:text-sm font-normal block mb-3">
           Guides de Voyage & Inspirations Culinaires

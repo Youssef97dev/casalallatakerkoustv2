@@ -744,6 +744,49 @@ const sitePages = [
       },
     ],
   },
+  {
+    pageUrl: "/blog/beldi-country-club-day-pass-vs-casa-lalla-takerkoust/",
+    lastmod: "2026-11-22",
+    priority: "0.85",
+    images: [
+      {
+        image:
+          "/images/beldi-country-club-marrakech-sunset-drinks-casa-lalla-takerkoust-terrace.webp",
+        alt: "Carved Moroccan doorway glowing with warm lanterns overlooking Lake Lalla Takerkoust at Casa Lalla Takerkoust, a magical golden hour stop down the Route du Barrage from Beldi Country Club",
+        title: "Golden Hour & Lanterns at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/beldi-country-club-day-pass-alternative-casa-lalla-takerkoust-lake-dining.webp",
+        alt: "Outdoor wooden dining tables overlooking the turquoise waters of Lake Lalla Takerkoust at Casa Lalla Takerkoust, a scenic Route du Barrage alternative to the Beldi Country Club day pass",
+        title: "Lakeside Dining Alternative to Beldi Country Club Day Pass",
+      },
+      {
+        image:
+          "/images/route-du-barrage-restaurant-casa-lalla-takerkoust-beldi-country-club-escape.webp",
+        alt: "Whitewashed arches, wooden bar, and open-air dining tables at Casa Lalla Takerkoust at sunset, the ideal afternoon escape for guests staying at Beldi Country Club Marrakech",
+        title: "Sunset Terrace at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-restaurant-bougainvillea-terrace-beldi-day-trip.webp",
+        alt: "Warmly lit dining room and outdoor tables framed by pink bougainvillea at Casa Lalla Takerkoust, a top lakeside restaurant excursion from Beldi Country Club",
+        title: "Bougainvillea Dining Terrace at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/candlelit-dinner-casa-lalla-takerkoust-rural-hotel-route-du-barrage.webp",
+        alt: "Romantic candlelit wooden dinner tables outdoors at Casa Lalla Takerkoust restaurant and rural hotel, an unforgettable evening escape near Beldi Country Club Marrakech",
+        title: "Candlelit Lakeside Dinner at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-rural-hotel-suite-balcony-near-beldi-country-club.webp",
+        alt: "Bright boutique suite with crisp white linens, traditional artwork, and a private sunlit balcony at Casa Lalla Takerkoust Rural Hotel, an overnight lakeside escape down the Route du Barrage from Beldi Country Club Marrakech",
+        title: "Suite with Balcony at Casa Lalla Takerkoust Rural Hotel",
+      },
+    ],
+  },
 ];
 
 // Build the XML structure

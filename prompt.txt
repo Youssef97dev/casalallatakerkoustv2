@@ -1,83 +1,75 @@
-# Task: Implement Bilingual SEO Day-Trip Blog Post (Selman Marrakech & Casa Lalla Takerkoust)
+# Task: Implement Bilingual SEO Comparison Blog Post (Beldi Country Club Day Pass vs. Casa Lalla Takerkoust)
 
 You are an expert Full-Stack Developer and Technical SEO Specialist working on the `casalallatakerkoust.com` codebase.
 
 ## 1. Objective
-We need to publish a high-converting, bilingual SEO travel guide on `casalallatakerkoust.com` that legally and organically intercepts search traffic for the ultra-luxury hotel **"Selman Marrakech"**. 
+Publish a high-converting, bilingual (English and French) SEO comparison guide on `casalallatakerkoust.com` that legally intercepts high-intent search traffic for `"beldi country club"`, `"beldi country club day pass"`, `"beldi country club marrakech"`, and `"beldi country club restaurant"` under Nominative Fair Use.
 
-The strategic angle: **The Amizmiz Road Connection**. Selman Marrakech is located on the Route d'Amizmiz—the exact same road that leads directly to Lake Lalla Takerkoust. We will position **Casa Lalla Takerkoust** as the ultimate, effortless nature day-trip for guests staying at the palatial Selman Marrakech, contrasting the hotel's palatial city luxury with our vibrant waterfront escapism.
+The strategic goal: Respectfully acknowledge Beldi Country Club's charm (rose gardens, ceramic workshops, pools), then **give Casa Lalla Takerkoust the clear advantage** for travelers seeking wide-open lake and High Atlas views, water sports, Agafay quad trails, and vibrant golden hour energy—just 25 minutes further down the exact same **Route du Barrage**.
 
 ## 2. Routing & Bilingual Architecture
-Inspect the existing blog setup and follow the established styling and routing conventions.
-
-* **English Route (`/`):**
-  * Target URL: `/blog/selman-marrakech-day-trip-casa-lalla-takerkoust`
-* **French Route (`/fr/`):**
-  * Target URL: `/fr/blog/excursion-selman-marrakech-casa-lalla-takerkoust`
-* **Hreflang & Canonical Alternates:**
-  * Configure proper `canonical` tags and bidirectional `hreflang` alternates (`en`, `fr`, and `x-default`).
-* **Sitemap:**
-  * Update `sitemap.xml` to include both new URLs (`priority: 0.8`).
+Follow the exact routing, i18n, and design system established in the `casalallatakerkoust.com` repository.
+* **English Route (`/`):** `/blog/beldi-country-club-day-pass-vs-casa-lalla-takerkoust`
+* **French Route (`/fr/`):** `/fr/blog/beldi-country-club-day-pass-vs-casa-lalla-takerkoust`
+* **Hreflang & Canonical:** Configure bidirectional `<link rel="alternate" hreflang="en" />`, `<link rel="alternate" hreflang="fr" />`, and `x-default` pointing to the English route.
+* **Internal Cross-Linking:** Link naturally to our existing Agafay/Kasbah d'If and Selman Marrakech blog posts. Update the Blog Index (`/` and `/fr/`) and add both URLs to `sitemap.xml` (`priority: 0.85`).
 
 ---
 
 ## 3. SEO Metadata & Schema Specifications
 
-### English Version (`/blog/selman-marrakech-day-trip-casa-lalla-takerkoust`)
-* **Meta Title:** `Staying at Selman Marrakech? The Perfect Lakeside Day Trip`
-* **Meta Description:** `Guests at Selman Marrakech love our lakeside oasis. Drive straight down the Amizmiz road for a luxury day pass, waterfront lunch, and sunset at Casa Lalla Takerkoust.`
-* **Keywords:** `selman marrakech, selman marrakech day pass, day trip from selman marrakech, route d'amizmiz, casa lalla takerkoust, lalla takerkoust restaurant, marrakech luxury day trip`
+### English Version (`/`)
+* **Meta Title:** `Beldi Country Club Day Pass vs. Casa Lalla Takerkoust: Best Marrakech Day Trip?`
+* **Meta Description:** `Comparing the Beldi Country Club day pass with Casa Lalla Takerkoust? Drive down the Route du Barrage to trade enclosed pools for lakefront dining, jet-skis & Atlas views.`
+* **Keywords:** `beldi country club, beldi country club day pass, beldi country club marrakech, beldi country club restaurant, best day pass marrakech, route du barrage marrakech, casa lalla takerkoust`
 
-### French Version (`/fr/blog/excursion-selman-marrakech-casa-lalla-takerkoust`)
-* **Meta Title:** `Séjour au Selman Marrakech ? L'Excursion Parfaite au Bord du Lac`
-* **Meta Description:** `Vous séjournez au Selman Marrakech ? Suivez la route d'Amizmiz pour un déjeuner les pieds dans l'eau et un day pass au bord du lac à Casa Lalla Takerkoust.`
-* **Keywords:** `selman marrakech, day pass selman marrakech, excursion selman marrakech, route d'amizmiz, casa lalla takerkoust, restaurant lac marrakech`
+### French Version (`/fr/`)
+* **Meta Title:** `Day Pass Beldi Country Club vs Casa Lalla Takerkoust : Lequel Choisir ?`
+* **Meta Description:** `Vous hésitez entre le day pass du Beldi Country Club Marrakech et Casa Lalla Takerkoust ? Continuez sur la route du Barrage pour un déjeuner au bord du lac face à l'Atlas.`
+* **Keywords:** `beldi country club, beldi country club day pass, beldi country club marrakech, restaurant beldi country club, meilleur day pass marrakech, route du barrage, casa lalla takerkoust`
 
-### JSON-LD Structured Data
-1. **`Article` Schema:** Include `headline`, `description`, `datePublished`, `author`, and `publisher` (Casa Lalla Takerkoust). Mention `Selman Marrakech` in the `about` property as a geographic starting point.
-2. **`FAQPage` Schema:** Include 3 rich FAQ items answering logistics on traveling from Selman Marrakech to Lake Lalla Takerkoust.
-
----
-
-## 4. Full Article Content & Copywriting Requirements
-
-Write engaging, luxury-hospitality editorial copy (minimum 1,000 words per language). Praise Selman Marrakech to build credibility, then hard-sell the waterfront experience of Casa Lalla Takerkoust.
-
-### Required Sections for the English Article (`/`):
-1. **Badge / Category Pill (Frosted Glass UI):** `Luxury Day Trips & Excursions` (Use `backdrop-blur-md`).
-2. **H1:** `Trading the Palace for the Lake: The Ultimate Day Trip from Selman Marrakech`
-3. **Introduction:**
-   * Validate the reader's choice: **Selman Marrakech** is an architectural masterpiece of Moorish luxury, famous for its Jacques Garcia design and Arabian horses.
-   * *The Pivot:* However, when you want to leave the palace walls and experience the wilder side of Morocco, you don't even need to change roads. Selman Marrakech sits directly on the **Route d'Amizmiz**—the straight road that leads directly to the shores of Lake Lalla Takerkoust and **Casa Lalla Takerkoust**.
-4. **H2: The Route d'Amizmiz Connection**
-   * Explain the logistics. It is a straight, scenic 35-minute drive from the gates of Selman Marrakech, leaving the city behind as the High Atlas Mountains get closer, culminating at the edge of the lake.
-5. **H2: The Contrast: Palatial Elegance vs. Waterfront Energy**
-   * Use a clean Tailwind Comparison Table. 
-   * Compare the highly manicured, serene, and formal luxury of **Selman Marrakech** with the vibrant, natural, open-air energy of **Casa Lalla Takerkoust** (jet-skis, Mediterranean-Moroccan sharing plates, upbeat sunset DJ grooves, and raw mountain views).
-6. **H2: Your Lakeside Itinerary: What to Do at Casa Lalla Takerkoust**
-   * **Lunch on the Water:** Fresh grilled seafood, tagines, and cocktails.
-   * **Adrenaline & Exploration:** Renting a jet-ski on the lake or taking a quad buggy from the restaurant up into the nearby Agafay Desert trails.
-   * **Golden Hour:** Why you must stay for sunset before driving back to Selman for your evening plans.
-7. **H2: Frequently Asked Questions**
-   * *Q1: How far is Casa Lalla Takerkoust from Selman Marrakech?*
-   * *Q2: Can the concierge at Selman Marrakech arrange transport to the lake?*
-   * *Q3: Do I need to book a table or day pass in advance?*
-8. **Conversion CTA Section:**
-   * High-contrast luxury CTA block inviting readers to book their waterfront lunch table or day pass to escape the city for the afternoon.
-
-### Required Sections for the French Article (`/fr/`):
-1. **H1:** `Du Palais au Lac : L'Excursion Incontournable depuis le Selman Marrakech`
-2. **Introduction:** Mention `Selman Marrakech` and `Casa Lalla Takerkoust`. Focus on the geographical advantage of the `Route d'Amizmiz`.
-3. **H2: L'Axe Route d'Amizmiz : La Voie Directe vers l'Évasion**
-4. **H2: Le Contraste Parfait : Élégance Palatiale et Énergie au Bord de l'Eau** (Include the comparison table).
-5. **H2: Votre Journée au Lac : Gastronomie et Jet-Ski à Casa Lalla Takerkoust**
-6. **H2: Questions Fréquentes (FAQ)** (3 questions matching the French JSON-LD `FAQPage` schema).
-7. **Conversion CTA Section:** Direct links to the French booking flow.
+### JSON-LD Structured Data (Both Languages)
+1. **`Article` Schema:** Include `headline`, `description`, `datePublished`, `author`, `publisher` (Casa Lalla Takerkoust), and `about` referencing both `Beldi Country Club` and `Casa Lalla Takerkoust`.
+2. **`FAQPage` Schema:** Include 3 rich FAQ items comparing the Beldi Country Club day pass experience with a lakeside day at Casa Lalla Takerkoust.
 
 ---
+
+## 4. Full Article Content Structure (Minimum 1,000 Words Per Language)
+
+Write authentic, luxury-hospitality editorial copy. Praise Beldi Country Club fairly to maintain editorial trust, then highlight why Casa Lalla Takerkoust delivers a more memorable, complete Moroccan day out.
+
+### Required Sections for English (`/`):
+1. **Badge / Category Pill (Frosted Glass UI):** `Marrakech Day Pass & Dining Guide` (`backdrop-blur-md`).
+2. **H1:** `Beldi Country Club Day Pass vs. Casa Lalla Takerkoust: Rose Gardens or Waterfront Oasis?`
+3. **Introduction (First 100 Words):**
+   * Hook travelers researching a **Beldi Country Club day pass** in Marrakech.
+   * Introduce the **Route du Barrage** connection: Beldi Country Club sits at Km 6 on the Route du Barrage. If you simply stay on that exact same road for 25 more minutes, the city walls disappear and open up to the turquoise lake and High Atlas peaks at **Casa Lalla Takerkoust**.
+4. **H2: What to Expect at Beldi Country Club Marrakech**
+   * Briefly highlight its appeal: lush rose gardens, traditional Moroccan architecture, greenhouse, ceramic souk, and heated pools. Include one clean outbound link (`rel="noopener noreferrer" target="_blank"`) to `https://beldicountryclub.com/`.
+   * *The Pivot:* Because it sits close to the city, Beldi is a popular stop for daytime crowds and offers a manicured, enclosed garden setting—great for a quiet poolside morning, but lacking open horizons or outdoor adventure.
+5. **H2: Why Casa Lalla Takerkoust Wins for a Full-Day Escape**
+   * **Uninterrupted Lake & Atlas Panoramas:** Trade walled gardens for wide-open waterfront views reflecting the snow-capped High Atlas Mountains.
+   * **Mediterranean-Moroccan Gastronomy by the Water:** Fresh grilled fish, shared tapas, wood-fired tagines, and handcrafted cocktails right at the water's edge.
+   * **Adventure Meets Relaxation:** Pair your lunch and sunbeds with jet-skiing, boat rides, or quad biking across the nearby Agafay Desert trails.
+   * **The Golden Hour Vibe:** Chic sunset music and cocktails as the sun drops behind the hills.
+6. **H2: Side-by-Side Comparison: Beldi Country Club vs. Casa Lalla Takerkoust**
+   * Clean Tailwind comparison table comparing: *Setting & Views*, *Atmosphere*, *Activities*, *Dining Style*, and *Location (Km 6 vs. Lake Shore on Route du Barrage)*.
+7. **H2: Frequently Asked Questions (Beldi Country Club & Lalla Takerkoust)**
+   * *Q1: How far is Casa Lalla Takerkoust from Beldi Country Club Marrakech?*
+   * *Q2: What is the difference between a Beldi Country Club day pass and a day at Casa Lalla Takerkoust?*
+   * *Q3: Can I combine a morning visit to Beldi Country Club with a late lunch and sunset at Casa Lalla Takerkoust?*
+8. **Conversion CTA Block:** High-contrast luxury CTA inviting readers to book their waterfront table, day pass, or water sports at Casa Lalla Takerkoust.
+
+### Required Sections for French (`/fr/`):
+Create a native-level French editorial adaptation preserving the exact same structure, comparison table, outbound link, FAQs, and persuasive conversion CTA:
+1. **H1:** `Day Pass au Beldi Country Club ou Casa Lalla Takerkoust : Jardins de Roses ou Oasis au Bord du Lac ?`
+2. **H2: L'Expérience Beldi Country Club Marrakech (Km 6, Route du Barrage)**
+3. **H2: Pourquoi Continuer sur la Route du Barrage Jusqu'à Casa Lalla Takerkoust ?**
+4. **H2: Le Comparatif : Beldi Country Club vs Casa Lalla Takerkoust**
+5. **H2: Questions Fréquentes (FAQ)**
+6. **Conversion CTA Block:** Direct links to the French reservation flow.
 
 ## 5. UI & Technical Polish
-* Apply frosted glass styling (`backdrop-blur-md` with semi-transparent backgrounds like `bg-casa-black/40`) on image captions and category badges.
-* Ensure language switching between the English and French versions of this post works seamlessly.
-* Ensure images have `alt` tags naturally mentioning both locations (e.g., `Casa Lalla Takerkoust day trip from Selman Marrakech`).
-* Run the build/typecheck command at the end to confirm zero compilation or routing issues.
+* Apply frosted glass styling (`backdrop-blur-md` with semi-transparent backgrounds) on image captions and category badges.
+* Ensure seamless language switching between `/` and `/fr/` for this exact post.
+* Run the build/typecheck command at the end to verify zero errors.
