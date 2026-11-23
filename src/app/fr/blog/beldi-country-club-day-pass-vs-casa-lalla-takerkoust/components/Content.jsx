@@ -465,6 +465,15 @@ const Content = () => {
           , Casa Lalla constitue le complément naturel et grandiose pour une
           journée hors du temps.
         </p>
+        <p>
+          Vous séjournez à l&apos;hôtel Beldi Country Club ? Consultez notre itinéraire dédié :{" "}
+          <Link
+            href="/fr/blog/beldi-country-club-marrakech-excursion-lac-takerkoust"
+            className="text-casa-scarlet underline decoration-casa-scarlet/40 underline-offset-4 hover:decoration-casa-scarlet transition-colors font-semibold"
+          >
+            Séjour au Beldi Country Club Marrakech ? Notre Itinéraire Idéal sur la Route du Barrage &rarr;
+          </Link>
+        </p>
       </section>
 
       {/* Section 5 : FAQ */}
@@ -572,6 +581,12 @@ const Content = () => {
             className="hover:text-casa-white transition-colors underline decoration-casa-white/30 underline-offset-4"
           >
             Le Restaurant &rarr;
+          </Link>
+          <Link
+            href="/fr/blog/beldi-country-club-marrakech-excursion-lac-takerkoust"
+            className="hover:text-casa-white transition-colors underline decoration-casa-white/30 underline-offset-4"
+          >
+            Excursion Beldi au Lac &rarr;
           </Link>
           <Link
             href="/fr/rural-hotel"

@@ -460,6 +460,15 @@ const Content = () => {
           , Casa Lalla represents the ultimate natural counterpart to royal city
           hospitality.
         </p>
+        <p>
+          Planning an overnight stay at Beldi Country Club? Check out our dedicated itinerary:{" "}
+          <Link
+            href="/blog/beldi-country-club-marrakech-lake-takerkoust-day-trip"
+            className="text-casa-scarlet underline decoration-casa-scarlet/40 underline-offset-4 hover:decoration-casa-scarlet transition-colors font-semibold"
+          >
+            Staying at Beldi Country Club? The Ultimate Route du Barrage Day Trip Itinerary &rarr;
+          </Link>
+        </p>
       </section>
 
       {/* Section 5: Frequently Asked Questions */}
@@ -565,6 +574,12 @@ const Content = () => {
             className="hover:text-casa-white transition-colors underline decoration-casa-white/30 underline-offset-4"
           >
             The Restaurant &rarr;
+          </Link>
+          <Link
+            href="/blog/beldi-country-club-marrakech-lake-takerkoust-day-trip"
+            className="hover:text-casa-white transition-colors underline decoration-casa-white/30 underline-offset-4"
+          >
+            Beldi Lake Day Trip Guide &rarr;
           </Link>
           <Link
             href="/rural-hotel"

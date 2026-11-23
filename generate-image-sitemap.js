@@ -787,6 +787,55 @@ const sitePages = [
       },
     ],
   },
+  {
+    pageUrl: "/blog/beldi-country-club-marrakech-lake-takerkoust-day-trip/",
+    lastmod: "2026-11-23",
+    priority: "0.9",
+    images: [
+      {
+        image:
+          "/images/beldi-country-club-marrakech-day-trip-casa-lalla-takerkoust-atlas-view.webp",
+        alt: "Panoramic waterfront terrace at Casa Lalla Takerkoust with Lake Lalla Takerkoust and High Atlas Mountain views, just 25 minutes down the Route du Barrage from Beldi Country Club Marrakech",
+        title: "Lake & Atlas Views Near Beldi Country Club Marrakech",
+      },
+      {
+        image:
+          "/images/beldi-country-club-marrakech-day-trip-waterfront-table-casa-lalla-takerkoust.webp",
+        alt: "Shaded wooden dining table with cushions overlooking golden reflections on Lake Lalla Takerkoust at Casa Lalla Takerkoust, a 25-minute day trip from Beldi Country Club Marrakech",
+        title: "Waterfront Table at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/mediterranean-seafood-lunch-casa-lalla-takerkoust-beldi-day-trip.webp",
+        alt: "Fresh grilled calamari with herbs, lemon, and cherry tomato salad served on a sunlit wooden table at Casa Lalla Takerkoust, the top lakeside lunch spot from Beldi Country Club Marrakech",
+        title: "Fresh Mediterranean Seafood Lunch at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/beldi-country-club-marrakech-excursion-casa-lalla-takerkoust-sunlit-courtyard.webp",
+        alt: "Sunlit courtyard framed by a whitewashed arch with turquoise wrought-iron chairs, tall cacti, and flowering trees at Casa Lalla Takerkoust, a Route du Barrage day trip from Beldi Country Club",
+        title: "Sunlit Mediterranean Courtyard at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-menu-route-du-barrage-lunch-beldi-country-club.webp",
+        alt: "Open wooden Casa Lalla Takerkoust restaurant menu beside wine glasses and ceramic plates in warm afternoon light, welcoming guests driving down the Route du Barrage from Beldi Country Club",
+        title: "Casa Lalla Takerkoust Restaurant Menu",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-twilight-dinner-route-du-barrage-beldi-country-club.webp",
+        alt: "Long wooden outdoor dining table glowing with warm lamps at twilight under whitewashed arches at Casa Lalla Takerkoust, an evening escape down the Route du Barrage from Beldi Country Club",
+        title: "Twilight Lakeside Dining at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/romantic-evening-table-casa-lalla-takerkoust-near-beldi-country-club.webp",
+        alt: "Overhead view of an intimate candlelit wooden table for two with woven placemats and rattan chairs at Casa Lalla Takerkoust, a romantic dinner getaway near Beldi Country Club Marrakech",
+        title: "Intimate Night Dining at Casa Lalla Takerkoust",
+      },
+    ],
+  },
 ];
 
 // Build the XML structure

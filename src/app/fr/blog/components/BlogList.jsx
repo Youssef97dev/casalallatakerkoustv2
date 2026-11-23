@@ -4,6 +4,18 @@ import React from "react";
 
 const blogPostsFr = [
   {
+    slug: "beldi-country-club-marrakech-excursion-lac-takerkoust",
+    title:
+      "Séjour au Beldi Country Club Marrakech ? Cap sur Casa Lalla Takerkoust",
+    excerpt:
+      "Vous séjournez au Beldi Country Club Marrakech ? Suivez la route du Barrage jusqu'à Casa Lalla Takerkoust pour un déjeuner au bord du lac, du jet-ski et un coucher de soleil.",
+    image:
+      "/images/beldi-country-club-marrakech-day-trip-casa-lalla-takerkoust-atlas-view.webp",
+    alt: "Terrasse du restaurant Casa Lalla Takerkoust au coucher du soleil face au lac Lalla Takerkoust depuis le Beldi Country Club",
+    badge: "Itinéraire & Escapade",
+    readTime: "8 min de lecture",
+  },
+  {
     slug: "beldi-country-club-day-pass-vs-casa-lalla-takerkoust",
     title:
       "Day Pass Beldi Country Club vs Casa Lalla Takerkoust : Lequel Choisir ?",

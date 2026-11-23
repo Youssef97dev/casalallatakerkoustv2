@@ -4,6 +4,18 @@ import React from "react";
 
 const blogPosts = [
   {
+    slug: "beldi-country-club-marrakech-lake-takerkoust-day-trip",
+    title:
+      "Staying at Beldi Country Club? The Ultimate Lake Lalla Takerkoust Day Trip",
+    excerpt:
+      "Staying at Beldi Country Club Marrakech? Follow the Route du Barrage straight to Casa Lalla Takerkoust for lakeside lunch, water sports, Agafay quads & golden hour views.",
+    image:
+      "/images/beldi-country-club-marrakech-day-trip-casa-lalla-takerkoust-atlas-view.webp",
+    alt: "Casa Lalla Takerkoust waterfront restaurant and sunset terrace overlooking Lake Lalla Takerkoust from Beldi Country Club",
+    badge: "Itinerary & Escape",
+    readTime: "8 min read",
+  },
+  {
     slug: "beldi-country-club-day-pass-vs-casa-lalla-takerkoust",
     title:
       "Beldi Country Club Day Pass vs. Casa Lalla Takerkoust: Best Marrakech Day Trip?",
