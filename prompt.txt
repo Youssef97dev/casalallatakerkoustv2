@@ -1,73 +1,75 @@
-# Task: Implement Bilingual SEO Itinerary Blog Post (Staying at Beldi Country Club? Drive Down the Route du Barrage to Casa Lalla Takerkoust)
+# Task: Implement Bilingual SEO Comparison Blog Post (Fairmont Day Pass vs. Casa Lalla Takerkoust)
 
 You are an expert Full-Stack Developer and Technical SEO Specialist working on the `casalallatakerkoust.com` codebase.
 
 ## 1. Objective
-Publish a second high-converting, bilingual (English and French) SEO travel guide on `casalallatakerkoust.com` targeting guests who are **staying at Beldi Country Club Marrakech** or searching for `"beldi country club marrakech"`, `"things to do near beldi country club"`, `"route du barrage marrakech"`, and `"lalla takerkoust from beldi country club"`.
+Publish a high-converting, bilingual (English and French) SEO comparison guide on `casalallatakerkoust.com` that legally intercepts high-intent search traffic for `"fairmont"`, `"fairmont day pass"`, `"fairmont marrakech"`, and `"fairmont restaurant"` under Nominative Fair Use.
 
-The strategic angle: **One Straight Road from Garden to Lake**. Guests staying at Beldi Country Club Hotel are already positioned on the Route du Barrage—making **Casa Lalla Takerkoust** the most effortless, rewarding afternoon escape for lakeside lunch, jet-skiing, Agafay quad tours, and sunset drinks.
+The strategic goal: Respectfully acknowledge the **Fairmont** Day Pass experience (2,000 m² pool, L'Olivier 3-course lunch, 1,400 MAD rate), then **give Casa Lalla Takerkoust the clear advantage** for travelers who want direct waterfront panoramas, barefoot bohemian luxury, jet-skiing, Agafay quad trails, and vibrant golden hour energy—just 20 minutes further down the exact same **Route d'Amizmiz**.
 
 ## 2. Routing & Bilingual Architecture
 Follow the exact routing, i18n, and design system established in the `casalallatakerkoust.com` repository.
-* **English Route (`/`):** `/blog/beldi-country-club-marrakech-lake-takerkoust-day-trip`
-* **French Route (`/fr/`):** `/fr/blog/beldi-country-club-marrakech-excursion-lac-takerkoust`
-* **Hreflang & Canonical:** Configure bidirectional `hreflang="en"`, `hreflang="fr"`, and `x-default` pointing to the English route.
-* **Internal Cross-Linking:** Cross-link this article with Prompt 1 (`beldi-country-club-day-pass-vs-casa-lalla-takerkoust`) so both Beldi-targeted posts form a tight topical silo. Update the Blog Index and `sitemap.xml` (`priority: 0.85`).
+* **English Route (`/`):** `/blog/fairmont-day-pass-vs-casa-lalla-takerkoust`
+* **French Route (`/fr/`):** `/fr/blog/fairmont-day-pass-vs-casa-lalla-takerkoust`
+* **Hreflang & Canonical:** Configure bidirectional `<link rel="alternate" hreflang="en" />`, `<link rel="alternate" hreflang="fr" />`, and `x-default` pointing to the English route.
+* **Internal Cross-Linking:** Link naturally to our existing Selman Marrakech, Beldi Country Club, and Agafay/Kasbah d'If blog posts. Update the Blog Index (`/` and `/fr/`) and add both URLs to `sitemap.xml` (`priority: 0.85`).
 
 ---
 
 ## 3. SEO Metadata & Schema Specifications
 
 ### English Version (`/`)
-* **Meta Title:** `Staying at Beldi Country Club? The Ultimate Lake Lalla Takerkoust Day Trip`
-* **Meta Description:** `Staying at Beldi Country Club Marrakech? Follow the Route du Barrage straight to Casa Lalla Takerkoust for lakeside lunch, water sports, Agafay quads & golden hour views.`
-* **Keywords:** `beldi country club marrakech, things to do near beldi country club, beldi country club hotel, route du barrage marrakech, lalla takerkoust day trip, casa lalla takerkoust`
+* **Meta Title:** `Fairmont Day Pass vs. Casa Lalla Takerkoust: Best Marrakech Day Out?`
+* **Meta Description:** `Comparing the Fairmont day pass with Casa Lalla Takerkoust? Drive 20 min down the Route d'Amizmiz for lakefront lunch, jet-skis & Atlas Mountain views.`
+* **Keywords:** `fairmont, fairmont day pass, fairmont marrakech, fairmont restaurant, best day pass marrakech, route d'amizmiz, casa lalla takerkoust`
 
 ### French Version (`/fr/`)
-* **Meta Title:** `Séjour au Beldi Country Club Marrakech ? Cap sur Casa Lalla Takerkoust`
-* **Meta Description:** `Vous séjournez au Beldi Country Club Marrakech ? Suivez la route du Barrage jusqu'à Casa Lalla Takerkoust pour un déjeuner au bord du lac, du jet-ski et un coucher de soleil.`
-* **Keywords:** `beldi country club marrakech, excursion beldi country club, hôtel beldi country club, route du barrage marrakech, lac lalla takerkoust, casa lalla takerkoust`
+* **Meta Title:** `Day Pass Fairmont vs Casa Lalla Takerkoust : Lequel Choisir à Marrakech ?`
+* **Meta Description:** `Vous comparez le day pass du Fairmont avec Casa Lalla Takerkoust ? Poursuivez 20 min sur la route d'Amizmiz pour un déjeuner au bord du lac face à l'Atlas.`
+* **Keywords:** `fairmont, fairmont day pass, day pass fairmont, fairmont marrakech, restaurant fairmont, route d'amizmiz, casa lalla takerkoust`
 
 ### JSON-LD Structured Data (Both Languages)
-1. **`Article` Schema:** Include `headline`, `description`, `datePublished`, `author`, and `publisher` (Casa Lalla Takerkoust).
-2. **`FAQPage` Schema:** Include 3 practical logistics FAQs for Beldi Country Club guests traveling to Lake Lalla Takerkoust.
+1. **`Article` Schema:** Include `headline`, `description`, `datePublished`, `author`, `publisher` (Casa Lalla Takerkoust), and `about` referencing both `Fairmont` and `Casa Lalla Takerkoust`.
+2. **`FAQPage` Schema:** Include 3 rich FAQ items comparing the Fairmont Day Pass with a lakeside day at Casa Lalla Takerkoust.
 
 ---
 
 ## 4. Full Article Content Structure (Minimum 1,000 Words Per Language)
 
-Write evocative, editorial luxury travel copy that feels like a local insider's tip for guests staying on the Route du Barrage.
+Write authentic, luxury-hospitality editorial copy using **`Fairmont`** naturally throughout headings and paragraphs.
 
 ### Required Sections for English (`/`):
-1. **Badge / Category Pill (Frosted Glass UI):** `Route du Barrage Insider Guide` (`backdrop-blur-md`).
-2. **H1:** `Staying at Beldi Country Club Marrakech? Why Your Best Afternoon Is Straight Down the Route du Barrage`
+1. **Badge / Category Pill (Frosted Glass UI):** `Marrakech Day Pass & Dining Guide` (`backdrop-blur-md`).
+2. **H1:** `Fairmont Day Pass vs. Casa Lalla Takerkoust: Resort Pool or Waterfront Oasis?`
 3. **Introduction (First 100 Words):**
-   * Validate the reader's stay at **Beldi Country Club Marrakech**—famous for its 15 hectares of rose gardens, olive trees, and serene pavilions.
-   * Reveal the geographic advantage: Beldi sits right on the **Route du Barrage**, literally named after the Lalla Takerkoust dam. In just 25 minutes straight down the same road, you leave the manicured gardens behind for the open waters and mountain air of **Casa Lalla Takerkoust**.
-4. **H2: The Route du Barrage Drive: From Rose Gardens to the High Atlas**
-   * Describe the scenic 25-minute drive south from Km 6 (include one clean outbound link `rel="noopener noreferrer" target="_blank"` to `https://beldicountryclub.com/`). Explain how easy it is by rental car, private hotel driver, or guided excursion.
-5. **H2: Your Afternoon Itinerary at Casa Lalla Takerkoust**
-   * **12:30 PM – Waterfront Lunch:** Arrive at Casa Lalla Takerkoust for a shaded deck table overlooking the lake—fresh grilled fish, Moroccan tagines, Mediterranean tapas, and chilled wine.
-   * **3:00 PM – Lake & Agafay Adventures:** Trade poolside lounging for adrenaline—jet-skiing or boat rides on Barrage Lalla Takerkoust, or a quad/buggy tour into the adjacent Agafay Desert hills.
-   * **5:30 PM – Golden Hour Sunset Ritual:** Unwind with signature cocktails and sunset grooves as the light turns gold over the water before heading back to Beldi Country Club for the night.
-6. **H2: Want to Stay Longer? Discover the Casa Lalla Takerkoust Rural Hotel**
-   * Briefly introduce the **Casa Lalla Takerkoust Rural Hotel** on the exact same shoreline for travelers who fall in love with the lake and want to split their Marrakech stay between Beldi's gardens and the waterfront.
-7. **H2: Frequently Asked Questions (Beldi Country Club to Lake Lalla Takerkoust)**
-   * *Q1: How long is the drive from Beldi Country Club Marrakech to Casa Lalla Takerkoust?*
-   * *Q2: Can the Beldi Country Club concierge arrange a private transfer to Lake Lalla Takerkoust?*
-   * *Q3: Do we need to reserve our lakeside lunch table and water sports in advance?*
-8. **Conversion CTA Block:** Direct booking button for lunch reservations, day passes, and quad/jet-ski packages, plus an internal link to the Beldi Day Pass comparison article.
+   * Hook travelers researching the **Fairmont** day pass (1,400 MAD pool & lunch experience).
+   * Reveal the **Route d'Amizmiz** connection: Fairmont sits at Km 12 on the Route d'Amizmiz. Stay on that exact same road for just 20 more minutes, and the manicured resort fairways open up to the turquoise waters of Barrage Lalla Takerkoust and **Casa Lalla Takerkoust**.
+4. **H2: What to Expect with the Fairmont Day Pass**
+   * Briefly outline its appeal: a 2,000 m² swimming pool, 3-course Mediterranean lunch at L'Olivier, 200 MAD spa credit, and polished 5-star resort dress codes (include one clean outbound link `rel="noopener noreferrer" target="_blank"` to `https://www.fairmont.com/en/hotels/marrakech/fairmont-royal-palm-marrakech/`).
+   * *The Pivot:* Note that it is a formal, classic hotel-pool day—ideal for quiet resort lounging, but lacking raw natural waterfront scenery, water sports, or desert adventure.
+5. **H2: Why Casa Lalla Takerkoust Wins for a Full-Day Escape**
+   * **Real Waterfront & High Atlas Panoramas:** Trade a manicured golf-course pool for direct shoreline dining overlooking turquoise lake water and the High Atlas peaks.
+   * **Barefoot Mediterranean-Moroccan Gastronomy:** Fresh grilled seafood, sharing tapas, traditional tagines, and signature cocktails without stiff hotel formality.
+   * **Adventure Meets Relaxation:** Pair your lunch and lakefront lounge with jet-skiing, boat cruises, or quad biking into the adjacent Agafay Desert trails.
+   * **Unmatched Value & Golden Hour Energy:** Chic sunset music and cocktails as the light turns gold over the water.
+6. **H2: Side-by-Side Comparison: Fairmont Day Pass vs. Casa Lalla Takerkoust**
+   * Build a clean, responsive Tailwind table comparing: *Setting & Views*, *Atmosphere & Dress Code*, *Dining Experience*, *Activities*, and *Location on Route d'Amizmiz*.
+7. **H2: Frequently Asked Questions (Fairmont & Lake Lalla Takerkoust)**
+   * *Q1: How far is Casa Lalla Takerkoust from Fairmont?*
+   * *Q2: What is the difference between a Fairmont day pass and a day at Casa Lalla Takerkoust?*
+   * *Q3: Do I need to book a table or water sports in advance at Casa Lalla Takerkoust?*
+8. **Conversion CTA Block:** High-contrast luxury CTA inviting readers to book their waterfront lunch table, day pass, or water sports at Casa Lalla Takerkoust.
 
 ### Required Sections for French (`/fr/`):
-Create a native-level French editorial adaptation preserving the exact same itinerary flow, Route du Barrage positioning, outbound link, FAQs, and conversion CTA:
-1. **H1:** `Séjour au Beldi Country Club Marrakech ? Votre Plus Bel Après-Midi Vous Attend au Bout de la Route du Barrage`
-2. **H2: 25 Minutes sur la Route du Barrage : Des Jardins de Roses au Haut Atlas**
-3. **H2: Votre Programme d'Après-Midi à Casa Lalla Takerkoust**
-4. **H2: Prolonger la Magie : L'Hôtel Rural Casa Lalla Takerkoust**
+Create a native-level French editorial adaptation preserving the exact same structure, comparison table, outbound link, FAQs, and persuasive conversion CTA:
+1. **H1:** `Day Pass au Fairmont ou Casa Lalla Takerkoust : Piscine de Resort ou Oasis au Bord du Lac ?`
+2. **H2: L'Expérience Day Pass au Fairmont (Km 12, Route d'Amizmiz)**
+3. **H2: Pourquoi Continuer 20 Minutes sur la Route d'Amizmiz Jusqu'à Casa Lalla Takerkoust ?**
+4. **H2: Le Comparatif : Fairmont vs Casa Lalla Takerkoust**
 5. **H2: Questions Fréquentes (FAQ)**
-6. **Conversion CTA Block:** Direct links to the French booking flow.
+6. **Conversion CTA Block:** Direct links to the French reservation flow.
 
 ## 5. UI & Technical Polish
-* Apply frosted glass styling (`backdrop-blur-md` with semi-transparent backgrounds) on image captions and category badges.
+* Apply frosted glass styling (`backdrop-blur-md` with semi-transparent backgrounds like `bg-casa-black/40`) on image captions and category badges.
 * Ensure seamless language switching between `/` and `/fr/` for this exact post.
 * Run the build/typecheck command at the end to verify zero errors.

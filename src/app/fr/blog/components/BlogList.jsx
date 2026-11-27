@@ -4,6 +4,18 @@ import React from "react";
 
 const blogPostsFr = [
   {
+    slug: "fairmont-day-pass-vs-casa-lalla-takerkoust",
+    title:
+      "Day Pass Fairmont vs Casa Lalla Takerkoust : Lequel Choisir à Marrakech ?",
+    excerpt:
+      "Vous comparez le day pass du Fairmont avec Casa Lalla Takerkoust ? Poursuivez 20 min sur la route d'Amizmiz pour un déjeuner au bord du lac face à l'Atlas.",
+    image:
+      "/images/fairmont-day-pass-alternative-casa-lalla-takerkoust-waterfront-terrace.webp",
+    alt: "Comparatif Day Pass Fairmont et Casa Lalla Takerkoust au bord du lac Lalla Takerkoust",
+    badge: "Day Pass & Déjeuner",
+    readTime: "10 min de lecture",
+  },
+  {
     slug: "beldi-country-club-marrakech-excursion-lac-takerkoust",
     title:
       "Séjour au Beldi Country Club Marrakech ? Cap sur Casa Lalla Takerkoust",

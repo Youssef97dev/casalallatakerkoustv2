@@ -745,6 +745,55 @@ const sitePages = [
     ],
   },
   {
+    pageUrl: "/blog/fairmont-day-pass-vs-casa-lalla-takerkoust/",
+    lastmod: "2026-11-27",
+    priority: "0.85",
+    images: [
+      {
+        image:
+          "/images/fairmont-day-pass-alternative-casa-lalla-takerkoust-waterfront-terrace.webp",
+        alt: "Bohemian waterfront dining terrace with hanging woven lamps, cushioned benches, and Lake Lalla Takerkoust views at Casa Lalla Takerkoust, a 20-minute alternative to the Fairmont day pass",
+        title: "Waterfront Terrace Alternative to Fairmont Day Pass",
+      },
+      {
+        image:
+          "/images/barefoot-luxury-lake-bar-casa-lalla-takerkoust-vs-fairmont-day-pass.webp",
+        alt: "Guest relaxing at the shaded outdoor wooden bar at Casa Lalla Takerkoust, showcasing barefoot lakeside luxury compared to a formal Fairmont day pass in Marrakech",
+        title: "Barefoot Luxury Bar at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-moroccan-archway-dining-near-fairmont-marrakech.webp",
+        alt: "Round wooden dining table with patterned bistro chairs framed by greenery and a carved Moroccan archway at Casa Lalla Takerkoust, straight down the Route d'Amizmiz from Fairmont",
+        title: "Garden Archway Dining Near Fairmont Marrakech",
+      },
+      {
+        image:
+          "/images/fairmont-day-pass-vs-casa-lalla-takerkoust-golden-hour-lake-dining.webp",
+        alt: "Wooden dining tables with white wire chairs and colorful woven placemats right at the water's edge with golden reflections at Casa Lalla Takerkoust, 20 minutes from Fairmont",
+        title: "Golden Hour Waterfront Dining at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-cactus-garden-restaurant-near-fairmont.webp",
+        alt: "Sunlit gravel courtyard with round wooden tables, woven chairs, and tall cacti at Casa Lalla Takerkoust restaurant, a breezy Route d'Amizmiz escape near Fairmont",
+        title: "Cactus Garden Restaurant at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/fairmont-marrakech-day-pass-vs-casa-lalla-takerkoust-lake-pergola.webp",
+        alt: "Shaded wooden pergola dining deck and bar overlooking the golden-hour waters of Lake Lalla Takerkoust at Casa Lalla Takerkoust, 20 minutes south of Fairmont on the Route d'Amizmiz",
+        title: "Golden Hour Pergola Overlooking Lake Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/lakeside-lunch-table-route-amizmiz-fairmont-day-pass-alternative.webp",
+        alt: "Intimate wooden lunch table shaded by green scalloped umbrellas looking through whitewashed arches toward Lake Lalla Takerkoust at Casa Lalla Takerkoust, an alternative to the Fairmont day pass",
+        title: "Shaded Lakeside Lunch Table at Casa Lalla Takerkoust",
+      },
+    ],
+  },
+  {
     pageUrl: "/blog/beldi-country-club-day-pass-vs-casa-lalla-takerkoust/",
     lastmod: "2026-11-22",
     priority: "0.85",
