@@ -477,6 +477,15 @@ const Content = () => {
           , créant un itinéraire magistral alliant raffinement hôtelier, grands
           espaces aquatiques et magie du désert de pierres.
         </p>
+        <p>
+          Vous séjournez au Fairmont Marrakech ? Découvrez notre itinéraire d&apos;après-midi dédié :{" "}
+          <Link
+            href="/fr/blog/fairmont-excursion-lac-takerkoust"
+            className="text-casa-scarlet underline decoration-casa-scarlet/40 underline-offset-4 hover:decoration-casa-scarlet transition-colors font-semibold"
+          >
+            Séjour au Fairmont ? L&apos;Excursion Parfaite à Casa Lalla Takerkoust &rarr;
+          </Link>
+        </p>
       </section>
 
       {/* Section 5 : Questions Fréquentes (FAQ) */}
@@ -573,6 +582,12 @@ const Content = () => {
 
         {/* Liens Internes en Réseau (Silo) */}
         <div className="mt-8 pt-6 border-t border-casa-white/20 flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest font-light text-casa-white/80">
+          <Link
+            href="/fr/blog/fairmont-excursion-lac-takerkoust"
+            className="hover:text-casa-white transition-colors underline decoration-casa-white/30 underline-offset-4"
+          >
+            Excursion Fairmont Lac &rarr;
+          </Link>
           <Link
             href="/fr/restaurant-casa-lalla"
             className="hover:text-casa-white transition-colors underline decoration-casa-white/30 underline-offset-4"

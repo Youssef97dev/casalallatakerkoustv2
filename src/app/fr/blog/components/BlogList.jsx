@@ -4,6 +4,17 @@ import React from "react";
 
 const blogPostsFr = [
   {
+    slug: "fairmont-excursion-lac-takerkoust",
+    title: "Séjour au Fairmont ? L'Excursion Parfaite à Casa Lalla Takerkoust",
+    excerpt:
+      "Vous séjournez au Fairmont à Marrakech ? Suivez la route d'Amizmiz pendant 20 minutes jusqu'à Casa Lalla Takerkoust pour un déjeuner au bord du lac, du jet-ski et un coucher de soleil.",
+    image:
+      "/images/fairmont-lake-takerkoust-day-trip-casa-lalla-atlas-terrace.webp",
+    alt: "Tables en bois en terrasse au bord de l'eau à Casa Lalla Takerkoust face au lac et aux sommets enneigés du Haut Atlas à l'heure dorée, une excursion à 20 minutes du Fairmont Marrakech",
+    badge: "Itinéraire & Escapade",
+    readTime: "9 min de lecture",
+  },
+  {
     slug: "fairmont-day-pass-vs-casa-lalla-takerkoust",
     title:
       "Day Pass Fairmont vs Casa Lalla Takerkoust : Lequel Choisir à Marrakech ?",

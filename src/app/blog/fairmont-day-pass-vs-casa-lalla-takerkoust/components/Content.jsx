@@ -467,6 +467,15 @@ const Content = () => {
           , creating a rich itinerary that seamlessly combines royal
           hospitality, open-water relaxation, and stone desert magic.
         </p>
+        <p>
+          Staying overnight at Fairmont Marrakech? Check out our dedicated afternoon itinerary:{" "}
+          <Link
+            href="/blog/fairmont-lake-takerkoust-day-trip"
+            className="text-casa-scarlet underline decoration-casa-scarlet/40 underline-offset-4 hover:decoration-casa-scarlet transition-colors font-semibold"
+          >
+            Staying at Fairmont? The Ultimate Lake Lalla Takerkoust Day Trip &rarr;
+          </Link>
+        </p>
       </section>
 
       {/* Section 5: Frequently Asked Questions */}
@@ -562,6 +571,12 @@ const Content = () => {
 
         {/* Silo Navigation Links */}
         <div className="mt-8 pt-6 border-t border-casa-white/20 flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest font-light text-casa-white/80">
+          <Link
+            href="/blog/fairmont-lake-takerkoust-day-trip"
+            className="hover:text-casa-white transition-colors underline decoration-casa-white/30 underline-offset-4"
+          >
+            Fairmont Lake Day Trip &rarr;
+          </Link>
           <Link
             href="/restaurant-casa-lalla"
             className="hover:text-casa-white transition-colors underline decoration-casa-white/30 underline-offset-4"

@@ -4,6 +4,17 @@ import React from "react";
 
 const blogPosts = [
   {
+    slug: "fairmont-lake-takerkoust-day-trip",
+    title: "Staying at Fairmont? The Ultimate Lake Lalla Takerkoust Day Trip",
+    excerpt:
+      "Staying at Fairmont in Marrakech? Drive 20 minutes down the Route d'Amizmiz to Casa Lalla Takerkoust for lakeside lunch, water sports, Agafay quads & golden hour views.",
+    image:
+      "/images/fairmont-lake-takerkoust-day-trip-casa-lalla-atlas-terrace.webp",
+    alt: "Waterfront wooden dining tables on the terrace at Casa Lalla Takerkoust overlooking Lake Lalla Takerkoust and the snow-capped High Atlas Mountains at golden hour, a 20-minute day trip from Fairmont Marrakech",
+    badge: "Itinerary & Escape",
+    readTime: "9 min read",
+  },
+  {
     slug: "fairmont-day-pass-vs-casa-lalla-takerkoust",
     title:
       "Fairmont Day Pass vs. Casa Lalla Takerkoust: Best Marrakech Day Out?",

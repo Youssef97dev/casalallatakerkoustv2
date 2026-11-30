@@ -745,6 +745,44 @@ const sitePages = [
     ],
   },
   {
+    pageUrl: "/blog/fairmont-lake-takerkoust-day-trip/",
+    lastmod: "2026-11-30",
+    priority: "0.85",
+    images: [
+      {
+        image:
+          "/images/fairmont-lake-takerkoust-day-trip-casa-lalla-atlas-terrace.webp",
+        alt: "Waterfront wooden dining tables on the terrace at Casa Lalla Takerkoust overlooking Lake Lalla Takerkoust and the snow-capped High Atlas Mountains at golden hour, a 20-minute day trip from Fairmont Marrakech",
+        title:
+          "Fairmont to Lake Lalla Takerkoust Day Trip — Casa Lalla Terrace",
+      },
+      {
+        image:
+          "/images/fairmont-lake-takerkoust-day-trip-whitewashed-courtyard-casa-lalla.webp",
+        alt: "Whitewashed courtyard with a wooden dining table, woven rattan chairs, palm trees, and green umbrellas at Casa Lalla Takerkoust, a 20-minute day trip from Fairmont",
+        title: "Whitewashed Courtyard Dining at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/fairmont-marrakech-excursion-turquoise-lake-terrace-casa-lalla-takerkoust.webp",
+        alt: "Sunlit gravel terrace with wooden tables and white wire chairs overlooking turquoise Lake Lalla Takerkoust and Atlas foothills, 20 minutes down the Route d'Amizmiz from Fairmont",
+        title: "Turquoise Lake Terrace Near Fairmont Marrakech",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-bougainvillea-veranda-lunch-from-fairmont.webp",
+        alt: "Covered whitewashed veranda framed by pink bougainvillea with sunlit wooden lunch tables at Casa Lalla Takerkoust, a scenic Route d'Amizmiz escape for Fairmont guests",
+        title: "Bougainvillea Veranda Lunch at Casa Lalla Takerkoust",
+      },
+      {
+        image:
+          "/images/candlelit-evening-dining-casa-lalla-takerkoust-fairmont-day-trip.webp",
+        alt: "Wooden dinner tables glowing with warm table lamps under scalloped umbrellas at Casa Lalla Takerkoust, an intimate evening atmosphere near Fairmont Marrakech",
+        title: "Candlelit Evening Dining at Casa Lalla Takerkoust",
+      },
+    ],
+  },
+  {
     pageUrl: "/blog/fairmont-day-pass-vs-casa-lalla-takerkoust/",
     lastmod: "2026-11-27",
     priority: "0.85",
