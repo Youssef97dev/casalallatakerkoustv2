@@ -1,0 +1,119 @@
+<?php
+// CORS Headers
+header("Access-Control-Allow-Origin: *");
+header("Access-Control-Allow-Methods: POST, OPTIONS");
+header("Access-Control-Allow-Headers: Content-Type");
+header("Content-Type: application/json; charset=UTF-8");
+
+if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
+    http_response_code(200);
+    exit();
+}
+
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    echo json_encode(['success' => false, 'error' => 'Invalid request method']);
+    exit;
+}
+
+// Safely capture both standard $_POST and raw JSON payloads
+$inputJSON = file_get_contents('php://input');
+$inputData = json_decode($inputJSON, true);
+$data = empty($_POST) && is_array($inputData) ? $inputData : $_POST;
+
+// Honeypot anti-spam check (if your form includes a hidden "website" field)
+if (!empty($data['website'])) {
+    echo json_encode([
+        'success' => true,
+        'message' => 'Booking request sent successfully'
+    ]);
+    exit;
+}
+
+// Map frontend payload keys to PHP variables
+$experience  = htmlspecialchars(trim($data['experience'] ?? ''));
+$date        = htmlspecialchars(trim($data['date'] ?? ''));
+$checkOut    = htmlspecialchars(trim($data['checkOut'] ?? ''));
+$timeSlot    = htmlspecialchars(trim($data['timeSlot'] ?? ''));
+$adults      = htmlspecialchars(trim((string)($data['adults'] ?? '')));
+$children    = htmlspecialchars(trim((string)($data['children'] ?? '0')));
+$name        = htmlspecialchars(trim($data['name'] ?? ''));
+$email       = filter_var(trim($data['email'] ?? ''), FILTER_SANITIZE_EMAIL);
+$phone       = htmlspecialchars(trim($data['phone'] ?? ''));
+$notes       = htmlspecialchars(trim($data['notes'] ?? ''));
+
+// Validation (checkOut, timeSlot, children, and notes are optional)
+if (
+    empty($experience) ||
+    empty($date) ||
+    empty($name) ||
+    empty($email) ||
+    empty($phone)
+) {
+    echo json_encode([
+        'success' => false,
+        'error' => 'Please fill all required fields'
+    ]);
+    exit;
+}
+
+// Email configuration
+$toEmail   = "reservations@casalallatakerkoust.com";
+$fromEmail = "reservations@casalallatakerkoust.com";
+$subject   = "Casa Lalla Takerkoust - New Booking ({$experience}) - {$name}";
+
+// HTML message
+$messageBody = "
+<html>
+<head>
+    <title>New Booking Request</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { padding: 20px; border: 1px solid #ddd; max-width: 600px; }
+        h2 { color: #d4af37; }
+        .label { font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class='container'>
+        <h2>New Booking Request</h2>
+        <p><span class='label'>Guest Name:</span> {$name}</p>
+        <p><span class='label'>Email:</span> {$email}</p>
+        <p><span class='label'>Phone / WhatsApp:</span> {$phone}</p>
+        <hr>
+        <p><span class='label'>Experience:</span> {$experience}</p>
+        <p><span class='label'>Date / Check-in:</span> {$date}</p>
+        " . (!empty($checkOut) ? "<p><span class='label'>Check-out:</span> {$checkOut}</p>" : "") . "
+        " . (!empty($timeSlot) ? "<p><span class='label'>Time / Arrival Slot:</span> {$timeSlot}</p>" : "") . "
+        <p><span class='label'>Guests:</span> {$adults} Adult(s), {$children} Child(ren)</p>
+        <hr>
+        <p><span class='label'>Special Requests / Notes:</span></p>
+        <p>" . (!empty($notes) ? nl2br($notes) : "—") . "</p>
+    </div>
+</body>
+</html>
+";
+
+// Headers
+$headers = "MIME-Version: 1.0\r\n";
+$headers .= "Content-type: text/html; charset=UTF-8\r\n";
+$headers .= "From: Casa Lalla Takerkoust <{$fromEmail}>\r\n";
+$headers .= "Reply-To: {$email}\r\n";
+
+// Send mail
+if (mail($toEmail, $subject, $messageBody, $headers)) {
+    echo json_encode([
+        'success' => true,
+        'message' => 'Booking request sent successfully'
+    ]);
+} else {
+    echo json_encode([
+        'success' => false,
+        'error' => 'Failed to send email'
+    ]);
+}
+?>
+
+
+this is the https://casalallatakerkoust.com/api/booking.php 
+
+the booking not sending ?

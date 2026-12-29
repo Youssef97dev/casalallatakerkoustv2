@@ -97,7 +97,7 @@ const Content = () => {
         further.
       </p>
       <Link
-        href="/reservation"
+        href="/booking"
         className={`mt-5 tracking-[0.2em] text-[11px] font-medium uppercase py-2.5 px-4 transition-all duration-300 ease-in-out border-2 border-casa-scarlet text-casa-scarlet hover:bg-casa-scarlet hover:text-casa-background rounded-full`}
       >
         Reservations

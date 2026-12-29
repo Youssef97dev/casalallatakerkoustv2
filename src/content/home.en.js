@@ -69,7 +69,7 @@ export const homeContentEn = {
   nav: {
     logoAlt: "Casa Lalla Takerkoust logo",
     reservationLabel: "Reservation",
-    reservationLink: "/reservation",
+    reservationLink: "/booking",
     openMenuAria: "Open navigation menu",
     closeMenuAria: "Close navigation menu",
     langSwitcherAria: "Language selection",
@@ -229,7 +229,7 @@ export const homeContentEn = {
       </>
     ),
     ctaLabel: "Reservations",
-    ctaLink: "/reservation",
+    ctaLink: "/booking",
     hospitalityTitle: "Warm Welcome & Inclusive Hospitality",
     hospitalityNote:
       "Casa Lalla warmly welcomes guests from around the globe, Moroccan residents, and travelers alike in the authentic spirit of Moroccan hospitality. To guarantee a peaceful and seamless lakeside experience, advance table reservations are recommended.",
@@ -279,7 +279,7 @@ export const homeContentEn = {
       </>
     ),
     ctaLabel: "Reservations",
-    ctaLink: "/reservation",
+    ctaLink: "/booking",
   },
   events: {
     heading: "Private Events & Destination Weddings",
@@ -406,7 +406,7 @@ export const homeContentEn = {
     navLinks: [
       { label: "RESTAURANT", href: "/restaurant-casa-lalla" },
       { label: "ACTIVITIES", href: "/lalla-takerkoust-activities" },
-      { label: "RESERVATION", href: "/reservation" },
+      { label: "RESERVATION", href: "/booking" },
       { label: "CONTACT", href: "/contact" },
       { label: "BLOG", href: "/blog" },
     ],

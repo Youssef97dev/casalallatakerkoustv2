@@ -7,8 +7,10 @@ import { IoIosMenu, IoMdClose } from "react-icons/io";
 import { RiArrowDownSLine } from "react-icons/ri";
 import { MdLanguage } from "react-icons/md";
 
-const Navbar = ({ content, change = false }) => {
+const Navbar = ({ content, change = false, langUrls }) => {
   const { nav, locale } = content;
+  const enLangHref = langUrls?.en || "/";
+  const frLangHref = langUrls?.fr || "/fr/";
   const [scrolled, setScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
@@ -137,7 +139,7 @@ const Navbar = ({ content, change = false }) => {
                         rel="alternate"
                         hrefLang="en"
                         lang="en"
-                        href="/"
+                        href={enLangHref}
                         aria-label={nav.switchToEnAria}
                         aria-current={locale === "en" ? "page" : undefined}
                       >
@@ -149,7 +151,7 @@ const Navbar = ({ content, change = false }) => {
                         rel="alternate"
                         hrefLang="fr"
                         lang="fr"
-                        href="/fr/"
+                        href={frLangHref}
                         aria-label={nav.switchToFrAria}
                         aria-current={locale === "fr" ? "page" : undefined}
                       >
@@ -209,7 +211,7 @@ const Navbar = ({ content, change = false }) => {
                     rel="alternate"
                     hrefLang="en"
                     lang="en"
-                    href="/"
+                    href={enLangHref}
                     aria-label={nav.switchToEnAria}
                   >
                     <Image
@@ -226,7 +228,7 @@ const Navbar = ({ content, change = false }) => {
                     rel="alternate"
                     hrefLang="fr"
                     lang="fr"
-                    href="/fr/"
+                    href={frLangHref}
                     aria-label={nav.switchToFrAria}
                   >
                     <Image

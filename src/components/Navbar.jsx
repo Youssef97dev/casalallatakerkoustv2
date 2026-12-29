@@ -56,7 +56,7 @@ const Navbar = ({ path, change = false }) => {
         <div className="flex lg:justify-start justify-end items-center gap-5 w-[26%] z-20">
           <div className="w-full lg:flex hidden justify-end items-center  text-casa-white cursor-pointer">
             <Link
-              href="/reservation"
+              href="/booking"
               className={`w-full rounded-full text-center uppercase lg:w-[60%] tracking-widest lg:tracking-[0.2em]  text-[12px] 2xl:text-[24px] leading-3 py-3 px-2 2xl:py-5 transition-all duration-300 ease-in-out ${
                 scrolled || change
                   ? "text-casa-scarlet bg-casa-background hover:bg-casa-scarlet hover:text-casa-background border-2 border-casa-scarlet"
@@ -198,7 +198,7 @@ const Navbar = ({ path, change = false }) => {
             </li>
             <li>
               <Link
-                href="/reservation"
+                href="/booking"
                 className={`tracking-[0.2em] text-[12px] leading-8.5 py-3 px-4 transition-all duration-300 ease-in-out border-2 border-casa-scarlet text-casa-scarlet rounded-full`}
               >
                 Reservation

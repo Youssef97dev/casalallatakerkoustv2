@@ -85,7 +85,7 @@ const Footer = () => {
               |
             </span>
             <Link
-              href="/reservation"
+              href="/booking"
               className="hover:text-casa-scarlet transition-colors"
             >
               RESERVATION

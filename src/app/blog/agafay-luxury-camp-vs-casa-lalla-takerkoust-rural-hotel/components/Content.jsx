@@ -547,7 +547,7 @@ const Content = () => {
             Book Hotel Stay
           </Link>
           <Link
-            href="/reservation"
+            href="/booking"
             className="w-full sm:w-auto px-8 py-3 bg-transparent border border-casa-white text-casa-white font-normal text-sm tracking-widest uppercase rounded-full hover:bg-casa-white hover:text-casa-scarlet transition-colors duration-200"
           >
             Reserve a Table

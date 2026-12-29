@@ -30,7 +30,7 @@ const AboutTwo = () => {
       </p>
       <div className="h-0.5 w-14 bg-casa-scarlet mx-auto my-4"></div>
       <Link
-        href="/reservation"
+        href="/booking"
         className={`tracking-[0.2em] mt-2 uppercase text-[11px] 2xl:text-[21px] font-medium  py-3 px-5 transition-all duration-300 ease-in-out border-2 border-casa-scarlet text-casa-scarlet rounded-full hover:bg-casa-scarlet hover:text-casa-background`}
       >
         Reservations
