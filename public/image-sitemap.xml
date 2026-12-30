@@ -2,8 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://casalallatakerkoust.com/gallery/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/casa-lalla-takerkoust-4x4-transfer-entrance-marrakech.webp</image:loc>
+      <image:caption>Branded white Land Rover Defender parked outside the whitewashed facade of Casa Lalla Takerkoust near Marrakech and the Agafay Desert | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Casa Lalla Takerkoust entrance with vintage white 4x4 Defender</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/lake-lalla-takerkoust-atlas-mountains-view-casa-lalla.webp</image:loc>
+      <image:caption>Sunlit lounge chairs overlooking sparkling Lake Lalla Takerkoust and the High Atlas Mountains framed by a green umbrella at Casa Lalla Takerkoust, Morocco | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Panoramic view of Lake Lalla Takerkoust and the Atlas Mountains</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/casa-lalla-takerkoust-outdoor-garden-restaurant-marrakech.webp</image:loc>
+      <image:caption>Outdoor dining tables set with blue glassware under olive trees and blooming bougainvillea at Casa Lalla Takerkoust restaurant near Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Garden restaurant seating at Casa Lalla Takerkoust, Lalla Takerkoust</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/casa-lalla-takerkoust-patio-restaurant-green-umbrellas.webp</image:loc>
+      <image:caption>View through a carved Moroccan wooden doorway onto the gravel dining patio with scalloped green umbrellas and rattan chairs at Casa Lalla Takerkoust, Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Sunlit patio dining under green umbrellas at Casa Lalla Takerkoust</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/casa-lalla-takerkoust-shaded-terrace-dining-marrakech.webp</image:loc>
+      <image:caption>Rustic chic shaded restaurant terrace with bamboo blinds, woven chairs, and lake views at Casa Lalla Takerkoust, Lake Lalla Takerkoust, Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Shaded lakeside dining terrace at Casa Lalla Takerkoust near Marrakech</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
     <image:image>
       <image:loc>https://casalallatakerkoust.com/images/artisan-cocktail-bar-lalla-takerkoust-selman-day-trip.webp</image:loc>
       <image:caption>Artisanal wooden cocktail bar at Casa Lalla Takerkoust, a chic afternoon stop during a day trip from Selman Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
@@ -35,15 +65,9 @@
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
     <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/restaurant-marocain-casa-lalla-takerkoust-cuisine-marrakech.webp</image:loc>
+      <image:loc>https://casalallatakerkoust.com/images/restaurants-marocain-casa-lalla-takerkoust-cuisine-marrakech.webp</image:loc>
       <image:caption>Traditional Moroccan tagine and refined local cuisine served at Casa Lalla Takerkoust restaurant near Marrakesh | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
       <image:title>Refined Moroccan Cuisine — Restaurant Casa Lalla Takerkoust</image:title>
-      <image:geo_location>Marrakech, Morocco</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/restaurant-casa-lalla-takerkoust-sunset-dining-marrakech.webp</image:loc>
-      <image:caption>Elegant table setting for lunch and sunset dining at Casa Lalla Takerkoust restaurant overlooking the water | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
-      <image:title>Sunset Dining Experience — Casa Lalla Takerkoust</image:title>
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
     <image:image>
@@ -100,6 +124,11 @@
       <image:title>Serene Nighttime Hotel Ambiance</image:title>
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
+  </url>
+  <url>
+    <loc>https://casalallatakerkoust.com/gallery/page/2/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
     <image:image>
       <image:loc>https://casalallatakerkoust.com/images/scenic-window-view-accommodation-agafay-marrakech.webp</image:loc>
       <image:caption>Looking out the bedroom window at the beautiful natural landscape surrounding the rural hotel. | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
@@ -131,9 +160,45 @@
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
     <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/restaurant-casa-lalla-takerkoust-agafay-vibes.webp</image:loc>
-      <image:caption>Restaurant Casa Lalla dining area overlooking Lake Takerkoust with Agafay desert vibes near Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
-      <image:title>Experience Restaurant Casa Lalla - Takerkoust &amp; Agafay Desert Dining</image:title>
+      <image:loc>https://casalallatakerkoust.com/images/best-moroccan-food-tagine-restaurant-marrakech.webp</image:loc>
+      <image:caption>Traditional gourmet Moroccan tagine served at a luxury restaurant near the Atlas Mountains | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Authentic Moroccan Cuisine at Casa Lalla best restaurant in marrakech</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/couples-dining-experience-restaurant-near-agafay.webp</image:loc>
+      <image:caption>Couple enjoying a luxury romantic dinner with sunset views near the Agafay desert, Morocco | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Romantic Couples Dining in Morocco</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/restaurant-casa-lalla-takerkoust-sunset-dining-marrakech.webp</image:loc>
+      <image:caption>Elegant table setting for lunch and sunset dining at Casa Lalla Takerkoust restaurant overlooking the water | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Sunset Dining Experience — Casa Lalla Takerkoust</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/luxury-rooftop-restaurant-agafay-desert-surroundings.webp</image:loc>
+      <image:caption>Luxurious boho rooftop seating area offering panoramic views of the Agafay desert surroundings | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Luxury Rooftop Lounge View in Agafay</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/romantic-dinner-marrakech-atlas-mountains-view.webp</image:loc>
+      <image:caption>Romantic candlelight dinner table setup with Atlas Mountains backdrop at Casa Lalla in Morocco | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Romantic Dinner Experience Near Marrakech</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/traditional-moroccan-tea-experience-takerkoust.webp</image:loc>
+      <image:caption>Pouring traditional Moroccan mint tea with a beautiful lake view at Casa Lalla restaurant | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Moroccan Mint Tea Experience</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/atlas-mountains-restaurant-panoramic-view-marrakech.webp</image:loc>
+      <image:caption>Stunning panoramic views of the snow-capped Atlas Mountains from a luxury dining table in Morocco | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Panoramic Atlas Mountains Dining</image:title>
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
     <image:image>
@@ -167,11 +232,28 @@
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
     <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/casa-lalla-takerkoust-entrance-marrakech.webp</image:loc>
+      <image:caption>Grand entrance to Casa Lalla Takerkoust, a premier Mykonos-style oasis near Marrakech | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Welcome to Casa Lalla Takerkoust: Your Lakeside Oasis</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+    <image:image>
       <image:loc>https://casalallatakerkoust.com/images/romantic-dinner-agafay-desert-under-stars.webp</image:loc>
       <image:caption>Elegant romantic dinner setup under the stars in the Agafay Desert with luxury service | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
       <image:title>Unforgettable Romantic Desert Dinner Under the Stars</image:title>
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
+    <image:image>
+      <image:loc>https://casalallatakerkoust.com/images/tourists-enjoying-drinks-lalla-takerkoust.webp</image:loc>
+      <image:caption>International tourists enjoying drinks and Ibiza beach club vibes at Lalla Takerkoust | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
+      <image:title>Enjoy Ibiza Beach Club Vibes at Lake Takerkoust</image:title>
+      <image:geo_location>Marrakech, Morocco</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://casalallatakerkoust.com/gallery/page/3/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
     <image:image>
       <image:loc>https://casalallatakerkoust.com/images/lalla-takerkoust-marrakech-weather-sunset.webp</image:loc>
       <image:caption>Golden hour sunset dinner at a luxury Agafay desert restaurant with perfect Marrakech weather | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
@@ -292,6 +374,11 @@
       <image:title>Sophisticated Outdoor Dining with Agafay Desert Vibes</image:title>
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
+  </url>
+  <url>
+    <loc>https://casalallatakerkoust.com/gallery/page/4/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
     <image:image>
       <image:loc>https://casalallatakerkoust.com/images/lakeside-picnic-atlas-mountains-view.webp</image:loc>
       <image:caption>Nightly stargazing sessions from our rooftop terrace under the clear Agafay desert skies | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
@@ -326,42 +413,6 @@
       <image:loc>https://casalallatakerkoust.com/images/organic-herb-garden-sustainable-culinary.webp</image:loc>
       <image:caption>Chic rooftop lounge with premium Ibiza vibes and panoramic Agafay desert sunset views | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
       <image:title>Chic Rooftop Lounge with Premium Ibiza Sunset Vibes</image:title>
-      <image:geo_location>Marrakech, Morocco</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/best-moroccan-food-tagine-restaurant-marrakech.webp</image:loc>
-      <image:caption>Traditional gourmet Moroccan tagine served at a luxury restaurant near the Atlas Mountains | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
-      <image:title>Authentic Moroccan Cuisine at Casa Lalla best restaurant in marrakech</image:title>
-      <image:geo_location>Marrakech, Morocco</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/couples-dining-experience-restaurant-near-agafay.webp</image:loc>
-      <image:caption>Couple enjoying a luxury romantic dinner with sunset views near the Agafay desert, Morocco | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
-      <image:title>Romantic Couples Dining in Morocco</image:title>
-      <image:geo_location>Marrakech, Morocco</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/luxury-rooftop-restaurant-agafay-desert-surroundings.webp</image:loc>
-      <image:caption>Luxurious boho rooftop seating area offering panoramic views of the Agafay desert surroundings | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
-      <image:title>Luxury Rooftop Lounge View in Agafay</image:title>
-      <image:geo_location>Marrakech, Morocco</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/romantic-dinner-marrakech-atlas-mountains-view.webp</image:loc>
-      <image:caption>Romantic candlelight dinner table setup with Atlas Mountains backdrop at Casa Lalla in Morocco | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
-      <image:title>Romantic Dinner Experience Near Marrakech</image:title>
-      <image:geo_location>Marrakech, Morocco</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/traditional-moroccan-tea-experience-takerkoust.webp</image:loc>
-      <image:caption>Pouring traditional Moroccan mint tea with a beautiful lake view at Casa Lalla restaurant | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
-      <image:title>Moroccan Mint Tea Experience</image:title>
-      <image:geo_location>Marrakech, Morocco</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>https://casalallatakerkoust.com/images/atlas-mountains-restaurant-panoramic-view-marrakech.webp</image:loc>
-      <image:caption>Stunning panoramic views of the snow-capped Atlas Mountains from a luxury dining table in Morocco | Restaurant Casa Lalla Takerkoust agafay vibes</image:caption>
-      <image:title>Panoramic Atlas Mountains Dining</image:title>
       <image:geo_location>Marrakech, Morocco</image:geo_location>
     </image:image>
   </url>

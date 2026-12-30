@@ -1,5 +1,45 @@
 [
   {
+    "image": "/images/casa-lalla-takerkoust-4x4-transfer-entrance-marrakech.webp",
+    "altEn": "Branded white Land Rover Defender parked outside the whitewashed facade of Casa Lalla Takerkoust near Marrakech and the Agafay Desert",
+    "titleEn": "Casa Lalla Takerkoust entrance with vintage white 4x4 Defender",
+    "altFr": "4x4 Land Rover Defender blanc de Casa Lalla Takerkoust stationné devant la façade blanche à Lalla Takerkoust, région de Marrakech",
+    "titleFr": "Entrée de Casa Lalla Takerkoust avec 4x4 Land Rover Defender blanc",
+    "class": "object-center"
+  },
+  {
+    "image": "/images/lake-lalla-takerkoust-atlas-mountains-view-casa-lalla.webp",
+    "altEn": "Sunlit lounge chairs overlooking sparkling Lake Lalla Takerkoust and the High Atlas Mountains framed by a green umbrella at Casa Lalla Takerkoust, Morocco",
+    "titleEn": "Panoramic view of Lake Lalla Takerkoust and the Atlas Mountains",
+    "altFr": "Transats face au lac Lalla Takerkoust et au Haut Atlas sous un parasol vert festonné à Casa Lalla Takerkoust, près de Marrakech",
+    "titleFr": "Vue panoramique sur le lac Lalla Takerkoust et les montagnes de l'Atlas",
+    "class": "object-center"
+  },
+  {
+    "image": "/images/casa-lalla-takerkoust-outdoor-garden-restaurant-marrakech.webp",
+    "altEn": "Outdoor dining tables set with blue glassware under olive trees and blooming bougainvillea at Casa Lalla Takerkoust restaurant near Marrakech",
+    "titleEn": "Garden restaurant seating at Casa Lalla Takerkoust, Lalla Takerkoust",
+    "altFr": "Restaurant en plein air dans le jardin de Casa Lalla Takerkoust",
+    "titleFr": "Tables de restaurant en plein air entourées d'oliviers et de bougainvilliers à Casa Lalla Takerkoust, près de Marrakech et du désert d'Agafay",
+    "class": "object-center"
+  },
+  {
+    "image": "/images/casa-lalla-takerkoust-patio-restaurant-green-umbrellas.webp",
+    "altEn": "View through a carved Moroccan wooden doorway onto the gravel dining patio with scalloped green umbrellas and rattan chairs at Casa Lalla Takerkoust, Marrakech",
+    "titleEn": "Sunlit patio dining under green umbrellas at Casa Lalla Takerkoust",
+    "altFr": "Vue depuis une porte traditionnelle en bois sculpté sur la terrasse en gravier avec parasols verts festonnés au restaurant Casa Lalla Takerkoust",
+    "titleFr": "Patio ensoleillé et parasols verts à Casa Lalla Takerkoust",
+    "class": "object-center"
+  },
+  {
+    "image": "/images/casa-lalla-takerkoust-shaded-terrace-dining-marrakech.webp",
+    "altEn": "Rustic chic shaded restaurant terrace with bamboo blinds, woven chairs, and lake views at Casa Lalla Takerkoust, Lake Lalla Takerkoust, Marrakech",
+    "titleEn": "Shaded lakeside dining terrace at Casa Lalla Takerkoust near Marrakech",
+    "altFr": "Terrasse de restaurant ombragée avec stores en bambou, chaises en rotin et vue sur le lac à Casa Lalla Takerkoust, Marrakech",
+    "titleFr": "Terrasse ombragée au bord du lac à Casa Lalla Takerkoust près de Marrakech",
+    "class": "object-center"
+  },
+  {
     "image": "/images/artisan-cocktail-bar-lalla-takerkoust-selman-day-trip.webp",
     "altEn": "Artisanal wooden cocktail bar at Casa Lalla Takerkoust, a chic afternoon stop during a day trip from Selman Marrakech",
     "titleEn": "Afternoon Cocktails at Casa Lalla Takerkoust",

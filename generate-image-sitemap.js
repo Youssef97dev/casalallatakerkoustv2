@@ -19,323 +19,382 @@ const sitePages = [
   // --- ENGLISH PAGES ---
   {
     pageUrl: "/gallery/",
-    lastmod: "2026-11-16",
+    lastmod: "2026-12-30",
     priority: "1.0",
     images: [
       {
         image:
+          "/images/casa-lalla-takerkoust-4x4-transfer-entrance-marrakech.webp",
+        title: "Casa Lalla Takerkoust entrance with vintage white 4x4 Defender",
+        alt: "Branded white Land Rover Defender parked outside the whitewashed facade of Casa Lalla Takerkoust near Marrakech and the Agafay Desert",
+      },
+      {
+        image:
+          "/images/lake-lalla-takerkoust-atlas-mountains-view-casa-lalla.webp",
+        title:
+          "Panoramic view of Lake Lalla Takerkoust and the Atlas Mountains",
+        alt: "Sunlit lounge chairs overlooking sparkling Lake Lalla Takerkoust and the High Atlas Mountains framed by a green umbrella at Casa Lalla Takerkoust, Morocco",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-outdoor-garden-restaurant-marrakech.webp",
+        title:
+          "Garden restaurant seating at Casa Lalla Takerkoust, Lalla Takerkoust",
+        alt: "Outdoor dining tables set with blue glassware under olive trees and blooming bougainvillea at Casa Lalla Takerkoust restaurant near Marrakech",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-patio-restaurant-green-umbrellas.webp",
+        title:
+          "Sunlit patio dining under green umbrellas at Casa Lalla Takerkoust",
+        alt: "View through a carved Moroccan wooden doorway onto the gravel dining patio with scalloped green umbrellas and rattan chairs at Casa Lalla Takerkoust, Marrakech",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-shaded-terrace-dining-marrakech.webp",
+        title:
+          "Shaded lakeside dining terrace at Casa Lalla Takerkoust near Marrakech",
+        alt: "Rustic chic shaded restaurant terrace with bamboo blinds, woven chairs, and lake views at Casa Lalla Takerkoust, Lake Lalla Takerkoust, Marrakech",
+      },
+      {
+        image:
           "/images/artisan-cocktail-bar-lalla-takerkoust-selman-day-trip.webp",
-        alt: "Artisanal wooden cocktail bar at Casa Lalla Takerkoust, a chic afternoon stop during a day trip from Selman Marrakech",
         title: "Afternoon Cocktails at Casa Lalla Takerkoust",
+        alt: "Artisanal wooden cocktail bar at Casa Lalla Takerkoust, a chic afternoon stop during a day trip from Selman Marrakech",
       },
       {
         image:
           "/images/mediterranean-restaurant-marrakech-day-pass-selman-guests.webp",
-        alt: "Beautifully set round table under Moroccan lanterns at Casa Lalla Takerkoust, waiting for Selman Marrakech day-trip guests",
         title: "Mediterranean Lunch for Selman Guests",
+        alt: "Beautifully set round table under Moroccan lanterns at Casa Lalla Takerkoust, waiting for Selman Marrakech day-trip guests",
       },
       {
         image:
           "/images/luxury-lake-view-dining-room-excursion-from-selman.webp",
-        alt: "Luxury indoor dining room with panoramic lake views at Casa Lalla Takerkoust, an easy drive from Selman Marrakech",
         title: "Lake View Dining at Casa Lalla Takerkoust",
+        alt: "Luxury indoor dining room with panoramic lake views at Casa Lalla Takerkoust, an easy drive from Selman Marrakech",
       },
       {
         image:
           "/images/waterfront-terrace-lunch-amizmiz-road-selman-marrakech.webp",
-        alt: "Covered waterfront dining terrace at Casa Lalla Takerkoust, located straight down the Amizmiz road from Selman Marrakech",
         title: "Waterfront Terrace Lunch on Amizmiz Road",
+        alt: "Covered waterfront dining terrace at Casa Lalla Takerkoust, located straight down the Amizmiz road from Selman Marrakech",
       },
       {
         image:
           "/images/restaurant-casa-lalla-takerkoust-terrace-lake-view.webp",
-        alt: "Outdoor dining table on the terrace at Casa Lalla Takerkoust restaurant with panoramic views of Lake Takerkoust and the Atlas Mountains",
         title: "Restaurant Terrace & Lake View — Casa Lalla Takerkoust",
+        alt: "Outdoor dining table on the terrace at Casa Lalla Takerkoust restaurant with panoramic views of Lake Takerkoust and the Atlas Mountains",
       },
       {
         image:
-          "/images/restaurant-marocain-casa-lalla-takerkoust-cuisine-marrakech.webp",
-        alt: "Traditional Moroccan tagine and refined local cuisine served at Casa Lalla Takerkoust restaurant near Marrakesh",
+          "/images/restaurants-marocain-casa-lalla-takerkoust-cuisine-marrakech.webp",
         title: "Refined Moroccan Cuisine — Restaurant Casa Lalla Takerkoust",
-      },
-      {
-        image:
-          "/images/restaurant-casa-lalla-takerkoust-sunset-dining-marrakech.webp",
-        alt: "Elegant table setting for lunch and sunset dining at Casa Lalla Takerkoust restaurant overlooking the water",
-        title: "Sunset Dining Experience — Casa Lalla Takerkoust",
+        alt: "Traditional Moroccan tagine and refined local cuisine served at Casa Lalla Takerkoust restaurant near Marrakesh",
       },
       {
         image: "/images/petit-dejeuner-piscine-hotel-lalla-takerkoust.webp",
-        alt: "Fresh morning breakfast served by the poolside at Casa Lalla Hotel Rural overlooking Lake Takerkoust.",
         title: "Morning Poolside Breakfast — Casa Lalla Hotel",
+        alt: "Fresh morning breakfast served by the poolside at Casa Lalla Hotel Rural overlooking Lake Takerkoust.",
       },
       {
         image: "/images/agafay-desert-accommodation-hotel-rural-oasis.webp",
-        alt: "Casa Lalla rural oasis located where the golden dunes of the Agafay Desert meet the water.",
         title: "Agafay Desert Accommodation Oasis",
+        alt: "Casa Lalla rural oasis located where the golden dunes of the Agafay Desert meet the water.",
       },
       {
         image:
           "/images/charming-guest-room-accommodation-lalla-takerkoust.webp",
-        alt: "One of the 9 uniquely designed charming guest rooms at Casa Lalla Takerkoust.",
         title: "Charming Boutique Hotel Room",
+        alt: "One of the 9 uniquely designed charming guest rooms at Casa Lalla Takerkoust.",
       },
       {
         image: "/images/elegant-bathroom-hotel-rural-agafay-desert.webp",
-        alt: "Elegant and clean guest bathroom featuring warm natural materials at Casa Lalla Hotel Rural.",
         title: "Elegant Hotel Bathroom Amenities",
+        alt: "Elegant and clean guest bathroom featuring warm natural materials at Casa Lalla Hotel Rural.",
       },
       {
         image: "/images/evening-dining-access-casa-lalla-restaurant.webp",
-        alt: "An intimate evening dining experience set up for guests transitioning from day to night.",
         title: "Intimate Evening Dining Experience",
+        alt: "An intimate evening dining experience set up for guests transitioning from day to night.",
       },
       {
         image:
           "/images/mediterranean-lifestyle-architecture-agafay-marrakech.webp",
-        alt: "Beautiful retro-bohemian architectural details embodying the Mediterranean lifestyle at the hotel.",
         title: "Retro-Bohemian Hotel Architecture",
+        alt: "Beautiful retro-bohemian architectural details embodying the Mediterranean lifestyle at the hotel.",
       },
       {
         image: "/images/poolside-breakfast-hotel-rural-lalla-takerkoust.webp",
-        alt: "Fresh morning breakfast served gently by the poolside for guests of the boutique hotel.",
         title: "Morning Poolside Breakfast",
+        alt: "Fresh morning breakfast served gently by the poolside for guests of the boutique hotel.",
       },
       {
         image: "/images/hotel-de-charme-marrakech-chambre-retro-boheme.webp",
-        alt: "Spacious retro-bohemian guest room blending vintage Moroccan warmth and understated elegance at Casa Lalla Hotel Rural.",
         title: "Boutique Hotel Room",
+        alt: "Spacious retro-bohemian guest room blending vintage Moroccan warmth and understated elegance at Casa Lalla Hotel Rural.",
       },
       {
         image: "/images/romantic-night-ambiance-boutique-hotel-marrakech.webp",
-        alt: "Serene and welcoming nighttime ambiance at Casa Lalla, illuminated by soft retro lighting.",
         title: "Serene Nighttime Hotel Ambiance",
+        alt: "Serene and welcoming nighttime ambiance at Casa Lalla, illuminated by soft retro lighting.",
       },
+    ],
+  },
+  {
+    pageUrl: "/gallery/page/2/",
+    lastmod: "2026-12-30",
+    priority: "0.8",
+    images: [
       {
         image: "/images/scenic-window-view-accommodation-agafay-marrakech.webp",
-        alt: "Looking out the bedroom window at the beautiful natural landscape surrounding the rural hotel.",
         title: "Scenic Room Views of Nature",
+        alt: "Looking out the bedroom window at the beautiful natural landscape surrounding the rural hotel.",
       },
       {
         image: "/images/shaded-guest-patio-room-view-lake-takerkoust.webp",
-        alt: "Shaded guest patio outside the room, the perfect spot to read and disconnect near Marrakech.",
         title: "Relaxing Guest Patio & Terrace",
+        alt: "Shaded guest patio outside the room, the perfect spot to read and disconnect near Marrakech.",
       },
       {
         image: "/images/patio-salon-boheme-hotel-marrakech-agafay.webp",
-        alt: "Shaded patio sofas and retro-bohemian outdoor lounge for relaxing at Casa Lalla Hotel Rural near Agafay.",
         title: "Bohemian Patio Lounge & Terrace — Casa Lalla",
+        alt: "Shaded patio sofas and retro-bohemian outdoor lounge for relaxing at Casa Lalla Hotel Rural near Agafay.",
       },
       {
         image: "/images/agafay-desert-sunset-dinner-restaurant-marrakech.webp",
-        alt: "Guests enjoying a boho sunset dinner and cocktails at Casa Lalla lounge near Agafay",
         title: "Agafay Sunset Dinner & Boho Lounge — Casa Lalla",
+        alt: "Guests enjoying a boho sunset dinner and cocktails at Casa Lalla lounge near Agafay",
       },
       {
         image: "/images/best-restaurant-lake-lalla-takerkoust-lunch-view.webp",
-        alt: "Fresh Mediterranean lunch served on the sunny terrace overlooking Lake Lalla Takerkoust",
         title: "Lake View Restaurant Lunch — Casa Lalla Takerkoust",
-      },
-      {
-        image: "/images/restaurant-casa-lalla-takerkoust-agafay-vibes.webp",
-        alt: "Restaurant Casa Lalla dining area overlooking Lake Takerkoust with Agafay desert vibes near Marrakech",
-        title:
-          "Experience Restaurant Casa Lalla - Takerkoust & Agafay Desert Dining",
-      },
-      {
-        image:
-          "/images/casa-lalla-takerkoust-restaurant-ibiza-style-marrakech.webp",
-        alt: "Exclusive Ibiza style restaurant and day club at Lake Lalla Takerkoust near Marrakech",
-        title:
-          "Experience Ibiza Style Luxury Dining at Lake Takerkoust Marrakech",
-      },
-      {
-        image: "/images/bohemian-terrace-dining-casa-lalla-takerkoust.webp",
-        alt: "Boho-chic terrace dining at Casa Lalla Takerkoust offering a luxury desert experience",
-        title: "Bohemian Luxury Terrace Dining Outside Marrakech",
-      },
-      {
-        image: "/images/atlas-mountains-view-from-restaurant-marrakech.webp",
-        alt: "Breathtaking Atlas Mountains view from a luxury day club and restaurant in Marrakech",
-        title: "Panoramic Atlas Mountain Views from Our Lakeside Restaurant",
-      },
-      {
-        image: "/images/spanish-tapas-mediterranean-food-marrakech.webp",
-        alt: "Gourmet Spanish tapas and Mediterranean food served at an upscale Marrakech restaurant",
-        title: "Premium Spanish Tapas & Mediterranean Cuisine in Marrakech",
-      },
-      {
-        image: "/images/signature-cocktails-day-club-marrakech.webp",
-        alt: "Signature craft cocktails at a luxury day club by Lake Takerkoust with Ibiza party vibes",
-        title: "Refresh with Signature Cocktails at Our Marrakech Day Club",
-      },
-      {
-        image: "/images/romantic-dinner-agafay-desert-under-stars.webp",
-        alt: "Elegant romantic dinner setup under the stars in the Agafay Desert with luxury service",
-        title: "Unforgettable Romantic Desert Dinner Under the Stars",
-      },
-      {
-        image: "/images/lalla-takerkoust-marrakech-weather-sunset.webp",
-        alt: "Golden hour sunset dinner at a luxury Agafay desert restaurant with perfect Marrakech weather",
-        title: "Golden Hour Luxury Sunset Dinner Near Marrakech",
-      },
-      {
-        image: "/images/agafay-desert-day-trip.webp",
-        alt: "Premium Mediterranean mezze platter served during a luxury Agafay Desert day trip",
-        title: "Indulge in Mediterranean Mezze on Your Agafay Day Trip",
-      },
-      {
-        image: "/images/restaurants-agafay-poolside-lunch.webp",
-        alt: "Luxury poolside lunch with Ibiza vibes in the rocky landscape of the Agafay desert",
-        title: "Luxury Poolside Lunch in the Agafay Desert",
-      },
-      {
-        image: "/images/private-events-restaurants-agafay-desert.webp",
-        alt: "Intricate Moroccan boho-chic decor at Casa Lalla, perfect for private events near Marrakech",
-        title: "Boho-Chic Private Event Venue at Casa Lalla Agafay",
-      },
-      {
-        image: "/images/casa-lalla-takerkoust-agafay-desert-view.webp",
-        alt: "Panoramic view of Casa Lalla Takerkoust luxury day club situated near the Agafay desert",
-        title: "Stunning Panoramic Views of Casa Lalla Takerkoust",
-      },
-      {
-        image: "/images/authentic-moroccan-food-marrakech-restaurants.webp",
-        alt: "Authentic high-end Moroccan food platter served at a trendy restaurant near Marrakech",
-        title: "High-End Authentic Moroccan Food Tasting",
-      },
-      {
-        image: "/images/agafay-desert-pool-ibiza-vibe-marrakech.webp",
-        alt: "Relaxing by the luxury pool at Casa Lalla Takerkoust with an exclusive Ibiza day club vibe",
-        title: "Exclusive Ibiza Vibe Poolside Lounge in Marrakech",
-      },
-      {
-        image: "/images/luxury-dining-takerkoust-mykonos-style.webp",
-        alt: "Outdoor luxury dining experience at Casa Lalla featuring a chic Mykonos aesthetic",
-        title: "Chic Mykonos-Style Outdoor Luxury Dining",
-      },
-      {
-        image: "/images/best-moroccan-food-lunch-lake-takerkoust.webp",
-        alt: "VIP guests enjoying a premium Moroccan food lunch overlooking Lake Takerkoust",
-        title: "Premium Moroccan Lunch Overlooking Lake Takerkoust",
-      },
-      {
-        image: "/images/sunset-party-agafay-ibiza-atmosphere.webp",
-        alt: "Vibrant sunset party atmosphere at Casa Lalla in Agafay featuring world-class Ibiza energy",
-        title: "Vibrant Ibiza-Style Sunset Party at Casa Lalla",
-      },
-      {
-        image: "/images/chic-desert-oasis-design-mykonos-inspiration.webp",
-        alt: "Chic desert oasis design of Casa Lalla drawing inspiration from luxury Mykonos architecture",
-        title: "Discover Our Mykonos-Inspired Desert Oasis",
-      },
-      {
-        image: "/images/casa-lalla-agafay-menu-moroccan-cuisine.webp",
-        alt: "A gourmet spread of traditional Moroccan cuisine from the exclusive Casa Lalla Agafay menu",
-        title: "Gourmet Moroccan Cuisine from the Casa Lalla Menu",
-      },
-      {
-        image: "/images/lalla-takerkoust-lake-weather-marrakech.webp",
-        alt: "Magical sunset over Lake Takerkoust with premium boho-chic Agafay desert vibes",
-        title: "Magical Sunset Views and Boho-Chic Desert Vibes",
-      },
-      {
-        image: "/images/agafay-desert-buggy-tour-marrakech.webp",
-        alt: "Elevated rooftop terrace view over the serene waters of Lake Takerkoust after a buggy tour",
-        title: "Rooftop Terrace Views over Serene Lake Takerkoust",
-      },
-      {
-        image: "/images/quad-biking-agafay-desert-marrakech.webp",
-        alt: "High-end mixology and creative cocktails at the best festive day club in Marrakech",
-        title: "Festive Day Club Mixology & Creative Cocktails",
-      },
-      {
-        image: "/images/agafay-desert-day-trip-shuttle-service.webp",
-        alt: "Attentive VIP service at an Agafay desert luxury camp providing a 5-star guest experience",
-        title: "5-Star VIP Service in the Agafay Desert",
-      },
-      {
-        image: "/images/mechoui-roasted-lamb-desert-dinner.webp",
-        alt: "Panoramic views of the Lake Takerkoust dam and the snow-capped High Atlas Mountains",
-        title: "Breathtaking Views of Lake Takerkoust and the Atlas Mountains",
-      },
-      {
-        image: "/images/spanish-paella-lakeside-marrakech-restaurant.webp",
-        alt: "Lush Mediterranean gardens for a peaceful escape combining Ibiza chill out with Marrakech charm",
-        title: "Peaceful Mediterranean Gardens with Ibiza Chill Vibes",
-      },
-      {
-        image: "/images/lobster-pastilla-mediterranean-cuisine-marrakech.webp",
-        alt: "Vibrant assortment of premium Moroccan salads at a top luxury restaurant in Marrakech",
-        title: "Premium Assortment of Authentic Moroccan Salads",
-      },
-      {
-        image: "/images/yoga-lalla-takerkoust-lake-meditation.webp",
-        alt: "Sophisticated outdoor dining with authentic Agafay vibes at our luxury Mykonos-style camp",
-        title: "Sophisticated Outdoor Dining with Agafay Desert Vibes",
-      },
-      {
-        image: "/images/lakeside-picnic-atlas-mountains-view.webp",
-        alt: "Nightly stargazing sessions from our rooftop terrace under the clear Agafay desert skies",
-        title: "Rooftop Stargazing Sessions in the Agafay Desert",
-      },
-      {
-        image: "/images/mastiha-signature-cocktail-marrakech-lounge.webp",
-        alt: "Fresh grilled Mediterranean octopus and seafood, a staple at our Mykonos-inspired restaurant",
-        title: "Fresh Grilled Mediterranean Seafood & Octopus",
-      },
-      {
-        image: "/images/restaurants-marocain-marrakech-chef.webp",
-        alt: "The perfect sunset aperitif at our luxury lounge bar overlooking Lake Lalla Takerkoust",
-        title: "Enjoy the Perfect Sunset Aperitif Overlooking the Lake",
-      },
-      {
-        image: "/images/mediterranean-mezze-platter-boho-chic.webp",
-        alt: "Elegant boho-chic afternoon tea service offering a luxury experience near Marrakech",
-        title: "Elegant Boho-Chic Afternoon Tea Experience",
-      },
-      {
-        image: "/images/floating-breakfast-heart-tray-private-pool.webp",
-        alt: "Action-packed quad biking and buggy tour through the rocky landscape of the Agafay desert",
-        title: "Action-Packed Agafay Desert Quad Biking Tour",
-      },
-      {
-        image: "/images/organic-herb-garden-sustainable-culinary.webp",
-        alt: "Chic rooftop lounge with premium Ibiza vibes and panoramic Agafay desert sunset views",
-        title: "Chic Rooftop Lounge with Premium Ibiza Sunset Vibes",
+        alt: "Fresh Mediterranean lunch served on the sunny terrace overlooking Lake Lalla Takerkoust",
       },
       {
         image: "/images/best-moroccan-food-tagine-restaurant-marrakech.webp",
-        alt: "Traditional gourmet Moroccan tagine served at a luxury restaurant near the Atlas Mountains",
         title:
           "Authentic Moroccan Cuisine at Casa Lalla best restaurant in marrakech",
+        alt: "Traditional gourmet Moroccan tagine served at a luxury restaurant near the Atlas Mountains",
       },
       {
         image: "/images/couples-dining-experience-restaurant-near-agafay.webp",
-        alt: "Couple enjoying a luxury romantic dinner with sunset views near the Agafay desert, Morocco",
         title: "Romantic Couples Dining in Morocco",
+        alt: "Couple enjoying a luxury romantic dinner with sunset views near the Agafay desert, Morocco",
+      },
+      {
+        image:
+          "/images/restaurant-casa-lalla-takerkoust-sunset-dining-marrakech.webp",
+        title: "Sunset Dining Experience — Casa Lalla Takerkoust",
+        alt: "Elegant table setting for lunch and sunset dining at Casa Lalla Takerkoust restaurant overlooking the water",
       },
       {
         image:
           "/images/luxury-rooftop-restaurant-agafay-desert-surroundings.webp",
-        alt: "Luxurious boho rooftop seating area offering panoramic views of the Agafay desert surroundings",
         title: "Luxury Rooftop Lounge View in Agafay",
+        alt: "Luxurious boho rooftop seating area offering panoramic views of the Agafay desert surroundings",
       },
       {
         image: "/images/romantic-dinner-marrakech-atlas-mountains-view.webp",
-        alt: "Romantic candlelight dinner table setup with Atlas Mountains backdrop at Casa Lalla in Morocco",
         title: "Romantic Dinner Experience Near Marrakech",
+        alt: "Romantic candlelight dinner table setup with Atlas Mountains backdrop at Casa Lalla in Morocco",
       },
       {
         image: "/images/traditional-moroccan-tea-experience-takerkoust.webp",
-        alt: "Pouring traditional Moroccan mint tea with a beautiful lake view at Casa Lalla restaurant",
         title: "Moroccan Mint Tea Experience",
+        alt: "Pouring traditional Moroccan mint tea with a beautiful lake view at Casa Lalla restaurant",
       },
       {
         image:
           "/images/atlas-mountains-restaurant-panoramic-view-marrakech.webp",
-        alt: "Stunning panoramic views of the snow-capped Atlas Mountains from a luxury dining table in Morocco",
         title: "Panoramic Atlas Mountains Dining",
+        alt: "Stunning panoramic views of the snow-capped Atlas Mountains from a luxury dining table in Morocco",
+      },
+      {
+        image:
+          "/images/casa-lalla-takerkoust-restaurant-ibiza-style-marrakech.webp",
+        title:
+          "Experience Ibiza Style Luxury Dining at Lake Takerkoust Marrakech",
+        alt: "Exclusive Ibiza style restaurant and day club at Lake Lalla Takerkoust near Marrakech",
+      },
+      {
+        image: "/images/bohemian-terrace-dining-casa-lalla-takerkoust.webp",
+        title: "Bohemian Luxury Terrace Dining Outside Marrakech",
+        alt: "Boho-chic terrace dining at Casa Lalla Takerkoust offering a luxury desert experience",
+      },
+      {
+        image: "/images/atlas-mountains-view-from-restaurant-marrakech.webp",
+        title: "Panoramic Atlas Mountain Views from Our Lakeside Restaurant",
+        alt: "Breathtaking Atlas Mountains view from a luxury day club and restaurant in Marrakech",
+      },
+      {
+        image: "/images/spanish-tapas-mediterranean-food-marrakech.webp",
+        title: "Premium Spanish Tapas & Mediterranean Cuisine in Marrakech",
+        alt: "Gourmet Spanish tapas and Mediterranean food served at an upscale Marrakech restaurant",
+      },
+      {
+        image: "/images/signature-cocktails-day-club-marrakech.webp",
+        title: "Refresh with Signature Cocktails at Our Marrakech Day Club",
+        alt: "Signature craft cocktails at a luxury day club by Lake Takerkoust with Ibiza party vibes",
+      },
+      {
+        image: "/images/casa-lalla-takerkoust-entrance-marrakech.webp",
+        title: "Welcome to Casa Lalla Takerkoust: Your Lakeside Oasis",
+        alt: "Grand entrance to Casa Lalla Takerkoust, a premier Mykonos-style oasis near Marrakech",
+      },
+      {
+        image: "/images/romantic-dinner-agafay-desert-under-stars.webp",
+        title: "Unforgettable Romantic Desert Dinner Under the Stars",
+        alt: "Elegant romantic dinner setup under the stars in the Agafay Desert with luxury service",
+      },
+      {
+        image: "/images/tourists-enjoying-drinks-lalla-takerkoust.webp",
+        title: "Enjoy Ibiza Beach Club Vibes at Lake Takerkoust",
+        alt: "International tourists enjoying drinks and Ibiza beach club vibes at Lalla Takerkoust",
+      },
+    ],
+  },
+  {
+    pageUrl: "/gallery/page/3/",
+    lastmod: "2026-12-30",
+    priority: "0.8",
+    images: [
+      {
+        image: "/images/lalla-takerkoust-marrakech-weather-sunset.webp",
+        title: "Golden Hour Luxury Sunset Dinner Near Marrakech",
+        alt: "Golden hour sunset dinner at a luxury Agafay desert restaurant with perfect Marrakech weather",
+      },
+      {
+        image: "/images/agafay-desert-day-trip.webp",
+        title: "Indulge in Mediterranean Mezze on Your Agafay Day Trip",
+        alt: "Premium Mediterranean mezze platter served during a luxury Agafay Desert day trip",
+      },
+      {
+        image: "/images/restaurants-agafay-poolside-lunch.webp",
+        title: "Luxury Poolside Lunch in the Agafay Desert",
+        alt: "Luxury poolside lunch with Ibiza vibes in the rocky landscape of the Agafay desert",
+      },
+      {
+        image: "/images/private-events-restaurants-agafay-desert.webp",
+        title: "Boho-Chic Private Event Venue at Casa Lalla Agafay",
+        alt: "Intricate Moroccan boho-chic decor at Casa Lalla, perfect for private events near Marrakech",
+      },
+      {
+        image: "/images/casa-lalla-takerkoust-agafay-desert-view.webp",
+        title: "Stunning Panoramic Views of Casa Lalla Takerkoust",
+        alt: "Panoramic view of Casa Lalla Takerkoust luxury day club situated near the Agafay desert",
+      },
+      {
+        image: "/images/authentic-moroccan-food-marrakech-restaurants.webp",
+        title: "High-End Authentic Moroccan Food Tasting",
+        alt: "Authentic high-end Moroccan food platter served at a trendy restaurant near Marrakech",
+      },
+      {
+        image: "/images/agafay-desert-pool-ibiza-vibe-marrakech.webp",
+        title: "Exclusive Ibiza Vibe Poolside Lounge in Marrakech",
+        alt: "Relaxing by the luxury pool at Casa Lalla Takerkoust with an exclusive Ibiza day club vibe",
+      },
+      {
+        image: "/images/luxury-dining-takerkoust-mykonos-style.webp",
+        title: "Chic Mykonos-Style Outdoor Luxury Dining",
+        alt: "Outdoor luxury dining experience at Casa Lalla featuring a chic Mykonos aesthetic",
+      },
+      {
+        image: "/images/best-moroccan-food-lunch-lake-takerkoust.webp",
+        title: "Premium Moroccan Lunch Overlooking Lake Takerkoust",
+        alt: "VIP guests enjoying a premium Moroccan food lunch overlooking Lake Takerkoust",
+      },
+      {
+        image: "/images/sunset-party-agafay-ibiza-atmosphere.webp",
+        title: "Vibrant Ibiza-Style Sunset Party at Casa Lalla",
+        alt: "Vibrant sunset party atmosphere at Casa Lalla in Agafay featuring world-class Ibiza energy",
+      },
+      {
+        image: "/images/chic-desert-oasis-design-mykonos-inspiration.webp",
+        title: "Discover Our Mykonos-Inspired Desert Oasis",
+        alt: "Chic desert oasis design of Casa Lalla drawing inspiration from luxury Mykonos architecture",
+      },
+      {
+        image: "/images/casa-lalla-agafay-menu-moroccan-cuisine.webp",
+        title: "Gourmet Moroccan Cuisine from the Casa Lalla Menu",
+        alt: "A gourmet spread of traditional Moroccan cuisine from the exclusive Casa Lalla Agafay menu",
+      },
+      {
+        image: "/images/lalla-takerkoust-lake-weather-marrakech.webp",
+        title: "Magical Sunset Views and Boho-Chic Desert Vibes",
+        alt: "Magical sunset over Lake Takerkoust with premium boho-chic Agafay desert vibes",
+      },
+      {
+        image: "/images/agafay-desert-buggy-tour-marrakech.webp",
+        title: "Rooftop Terrace Views over Serene Lake Takerkoust",
+        alt: "Elevated rooftop terrace view over the serene waters of Lake Takerkoust after a buggy tour",
+      },
+      {
+        image: "/images/quad-biking-agafay-desert-marrakech.webp",
+        title: "Festive Day Club Mixology & Creative Cocktails",
+        alt: "High-end mixology and creative cocktails at the best festive day club in Marrakech",
+      },
+      {
+        image: "/images/agafay-desert-day-trip-shuttle-service.webp",
+        title: "5-Star VIP Service in the Agafay Desert",
+        alt: "Attentive VIP service at an Agafay desert luxury camp providing a 5-star guest experience",
+      },
+      {
+        image: "/images/mechoui-roasted-lamb-desert-dinner.webp",
+        title: "Breathtaking Views of Lake Takerkoust and the Atlas Mountains",
+        alt: "Panoramic views of the Lake Takerkoust dam and the snow-capped High Atlas Mountains",
+      },
+      {
+        image: "/images/spanish-paella-lakeside-marrakech-restaurant.webp",
+        title: "Peaceful Mediterranean Gardens with Ibiza Chill Vibes",
+        alt: "Lush Mediterranean gardens for a peaceful escape combining Ibiza chill out with Marrakech charm",
+      },
+      {
+        image: "/images/lobster-pastilla-mediterranean-cuisine-marrakech.webp",
+        title: "Premium Assortment of Authentic Moroccan Salads",
+        alt: "Vibrant assortment of premium Moroccan salads at a top luxury restaurant in Marrakech",
+      },
+      {
+        image: "/images/yoga-lalla-takerkoust-lake-meditation.webp",
+        title: "Sophisticated Outdoor Dining with Agafay Desert Vibes",
+        alt: "Sophisticated outdoor dining with authentic Agafay vibes at our luxury Mykonos-style camp",
+      },
+    ],
+  },
+  {
+    pageUrl: "/gallery/page/4/",
+    lastmod: "2026-12-30",
+    priority: "0.8",
+    images: [
+      {
+        image: "/images/lakeside-picnic-atlas-mountains-view.webp",
+        title: "Rooftop Stargazing Sessions in the Agafay Desert",
+        alt: "Nightly stargazing sessions from our rooftop terrace under the clear Agafay desert skies",
+      },
+      {
+        image: "/images/mastiha-signature-cocktail-marrakech-lounge.webp",
+        title: "Fresh Grilled Mediterranean Seafood & Octopus",
+        alt: "Fresh grilled Mediterranean octopus and seafood, a staple at our Mykonos-inspired restaurant",
+      },
+      {
+        image: "/images/restaurants-marocain-marrakech-chef.webp",
+        title: "Enjoy the Perfect Sunset Aperitif Overlooking the Lake",
+        alt: "The perfect sunset aperitif at our luxury lounge bar overlooking Lake Lalla Takerkoust",
+      },
+      {
+        image: "/images/mediterranean-mezze-platter-boho-chic.webp",
+        title: "Elegant Boho-Chic Afternoon Tea Experience",
+        alt: "Elegant boho-chic afternoon tea service offering a luxury experience near Marrakech",
+      },
+      {
+        image: "/images/floating-breakfast-heart-tray-private-pool.webp",
+        title: "Action-Packed Agafay Desert Quad Biking Tour",
+        alt: "Action-packed quad biking and buggy tour through the rocky landscape of the Agafay desert",
+      },
+      {
+        image: "/images/organic-herb-garden-sustainable-culinary.webp",
+        title: "Chic Rooftop Lounge with Premium Ibiza Sunset Vibes",
+        alt: "Chic rooftop lounge with premium Ibiza vibes and panoramic Agafay desert sunset views",
       },
     ],
   },
