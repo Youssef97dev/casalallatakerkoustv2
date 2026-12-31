@@ -4,15 +4,13 @@ export const homeContentFr = {
   locale: "fr",
   htmlLang: "fr",
   meta: {
-    title:
-      "Casa Lalla Takerkoust | Restaurant au Lac & Day Pass près de Marrakech",
+    title: "Casa Lalla Takerkoust | Restaurant, Piscine & Hôtel au Lac",
     description:
-      "Découvrez Casa Lalla au lac de Takerkoust près de Marrakech : déjeuner au bord du lac, cuisine marocaine raffinée, day pass, jet ski & quad vers Agafay. Réservez.",
+      "Restaurant au bord du lac Lalla Takerkoust (35 min de Marrakech), day pass piscine, hôtel rural 9 chambres et activités Agafay. Carte, tarifs et réservation.",
     canonical: "https://casalallatakerkoust.com/fr/",
-    ogTitle:
-      "Casa Lalla Takerkoust | Restaurant au Lac & Day Pass près de Marrakech",
+    ogTitle: "Casa Lalla Takerkoust | Restaurant, Piscine & Hôtel au Lac",
     ogDescription:
-      "Restaurant d’exception et havre de détente au lac Lalla Takerkoust près de Marrakech. Déjeuner au lac, cuisine marocaine, jet ski & quad vers Agafay. Réservez votre table.",
+      "Restaurant au bord du lac Lalla Takerkoust (35 min de Marrakech), day pass piscine, hôtel rural 9 chambres et activités Agafay. Carte, tarifs et réservation.",
     ogLocale: "fr_FR",
     ogLocaleAlternate: "en_US",
   },
@@ -68,7 +66,7 @@ export const homeContentFr = {
   nav: {
     logoAlt: "Logo Casa Lalla Takerkoust",
     reservationLabel: "Réservation",
-    reservationLink: "/fr/reservation",
+    reservationLink: "/fr/reservation/",
     openMenuAria: "Ouvrir le menu de navigation",
     closeMenuAria: "Fermer le menu de navigation",
     langSwitcherAria: "Sélection de la langue",
@@ -76,13 +74,14 @@ export const homeContentFr = {
     switchToFrAria: "Français",
     links: [
       { label: "Accueil", href: "/fr/" },
-      { label: "Restaurant", href: "/fr/restaurant-casa-lalla" },
-      { label: "Hôtel Rural", href: "/fr/rural-hotel" },
-      { label: "Événements privés", href: "/fr/private-events" },
-      { label: "Activités", href: "/fr/lalla-takerkoust-activities" },
-      { label: "Menu", href: "/fr/menu" },
-      { label: "Galerie", href: "/fr/gallery" },
-      { label: "Contact", href: "/fr/contact" },
+      { label: "Restaurant", href: "/fr/restaurant-casa-lalla/" },
+      { label: "Hôtel Rural", href: "/fr/rural-hotel/" },
+      { label: "Événements privés", href: "/fr/private-events/" },
+      { label: "Activités", href: "/fr/lalla-takerkoust-activities/" },
+      { label: "Menu", href: "/fr/menu/" },
+      { label: "Galerie", href: "/fr/gallery/" },
+      { label: "Blog", href: "/fr/blog/" },
+      { label: "Contact", href: "/fr/contact/" },
     ],
   },
   hero: {
@@ -199,7 +198,7 @@ export const homeContentFr = {
       </>
     ),
     ctaLabel: "Réservations",
-    ctaLink: "/fr/reservation",
+    ctaLink: "/fr/reservation/",
     hospitalityTitle: "Esprit d’Accueil & Hospitalité Marocaine",
     hospitalityNote:
       "Casa Lalla accueille chaleureusement les hôtes de toutes nationalités, les résidents marocains et les voyageurs dans la pure tradition de l’hospitalité marocaine. Afin de garantir un accueil privilégié au bord du lac, la réservation préalable de votre table est vivement recommandée.",
@@ -212,21 +211,21 @@ export const homeContentFr = {
         image: "/images/fine-dining-interior-casa-lalla-takerkoust.webp",
         alt: "Intérieur élégant et tables en terrasse au restaurant Casa Lalla Takerkoust",
         titleAttr: "Restaurant gastronomique à Casa Lalla Takerkoust",
-        link: "/fr/restaurant-casa-lalla",
+        link: "/fr/restaurant-casa-lalla/",
       },
       {
         title: "Activités",
         image: "/images/adrenaline-quad-biking-marrakech-desert.webp",
         alt: "Randonnées en quad, jet ski et activités de plein air au lac de Takerkoust et Agafay",
         titleAttr: "Activités de plein air et excursions dans le désert",
-        link: "/fr/lalla-takerkoust-activities",
+        link: "/fr/lalla-takerkoust-activities/",
       },
       {
         title: "Événements Privés",
         image: "/images/private-event-wedding-setup-casa-lalla.webp",
         alt: "Mise en place de table soignée pour mariages et réceptions privées à Casa Lalla",
         titleAttr: "Espace d’événements privés et mariages au bord du lac",
-        link: "/fr/private-events",
+        link: "/fr/private-events/",
       },
     ],
   },
@@ -239,7 +238,7 @@ export const homeContentFr = {
       </>
     ),
     ctaLabel: "Réservations",
-    ctaLink: "/fr/reservation",
+    ctaLink: "/fr/reservation/",
   },
   events: {
     heading: "Événements Privés & Mariages d’Exception",
@@ -254,7 +253,7 @@ export const homeContentFr = {
       </>
     ),
     ctaLabel: "Découvrir nos événements",
-    ctaLink: "/fr/private-events",
+    ctaLink: "/fr/private-events/",
     ctaAria: "Découvrez les événements privés et mariages à Casa Lalla Takerkoust",
     image: {
       src: "/images/mediterranean-seafood-cuisine-marrakech.webp",
@@ -275,7 +274,7 @@ export const homeContentFr = {
       </>
     ),
     ctaLabel: "Découvrir les activités",
-    ctaLink: "/fr/lalla-takerkoust-activities",
+    ctaLink: "/fr/lalla-takerkoust-activities/",
     ctaAria: "Découvrez les activités de plein air et excursions au lac de Takerkoust",
     image: {
       src: "/images/agafay-desert-buggy-tour-marrakech.webp",
@@ -345,11 +344,15 @@ export const homeContentFr = {
     hoursStatus: siteConfig.hours.daysFr,
     hoursTime: `Horaires d’ouverture\u00A0: ${siteConfig.hours.formattedFr}`,
     navLinks: [
-      { label: "RESTAURANT", href: "/fr/restaurant-casa-lalla" },
-      { label: "ACTIVITÉS", href: "/fr/lalla-takerkoust-activities" },
-      { label: "RÉSERVATION", href: "/fr/reservation" },
-      { label: "CONTACT", href: "/fr/contact" },
-      { label: "BLOG", href: "/fr/blog" },
+      { label: "RESTAURANT", href: "/fr/restaurant-casa-lalla/" },
+      { label: "HÔTEL RURAL", href: "/fr/rural-hotel/" },
+      { label: "MENU", href: "/fr/menu/" },
+      { label: "ACTIVITÉS", href: "/fr/lalla-takerkoust-activities/" },
+      { label: "ÉVÉNEMENTS PRIVÉS", href: "/fr/private-events/" },
+      { label: "GALERIE", href: "/fr/gallery/" },
+      { label: "RÉSERVATION", href: "/fr/reservation/" },
+      { label: "BLOG", href: "/fr/blog/" },
+      { label: "CONTACT", href: "/fr/contact/" },
     ],
     socialAria: {
       instagram: "Consulter la page Instagram de Casa Lalla",
@@ -359,9 +362,9 @@ export const homeContentFr = {
       maps: "Localiser Casa Lalla sur Google Maps",
     },
     privacyPolicyLabel: "Politique de Confidentialité",
-    privacyPolicyLink: "/fr/politique-de-confidentialite",
+    privacyPolicyLink: "/fr/politique-de-confidentialite/",
     legalLabel: "Politique de Confidentialité",
-    legalLink: "/fr/politique-de-confidentialite",
+    legalLink: "/fr/politique-de-confidentialite/",
     newsletterTitle: "Restez informé",
     newsletterDesc:
       "Inscrivez-vous pour recevoir la lettre d’information de Casa Lalla Takerkoust.",

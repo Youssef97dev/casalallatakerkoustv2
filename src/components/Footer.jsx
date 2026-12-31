@@ -67,7 +67,7 @@ const Footer = () => {
             className="text-xs sm:text-sm font-aktiv font-light tracking-wider flex flex-wrap justify-center items-center gap-x-3 gap-y-2 text-casa-black/90"
           >
             <Link
-              href="/restaurant-casa-lalla"
+              href="/restaurant-casa-lalla/"
               className="hover:text-casa-scarlet transition-colors"
             >
               RESTAURANT
@@ -76,7 +76,25 @@ const Footer = () => {
               |
             </span>
             <Link
-              href="/lalla-takerkoust-activities"
+              href="/rural-hotel/"
+              className="hover:text-casa-scarlet transition-colors"
+            >
+              RURAL HOTEL
+            </Link>
+            <span className="opacity-30" aria-hidden="true">
+              |
+            </span>
+            <Link
+              href="/menu/"
+              className="hover:text-casa-scarlet transition-colors"
+            >
+              MENU
+            </Link>
+            <span className="opacity-30" aria-hidden="true">
+              |
+            </span>
+            <Link
+              href="/lalla-takerkoust-activities/"
               className="hover:text-casa-scarlet transition-colors"
             >
               ACTIVITIES
@@ -85,7 +103,25 @@ const Footer = () => {
               |
             </span>
             <Link
-              href="/booking"
+              href="/private-events/"
+              className="hover:text-casa-scarlet transition-colors"
+            >
+              PRIVATE EVENTS
+            </Link>
+            <span className="opacity-30" aria-hidden="true">
+              |
+            </span>
+            <Link
+              href="/gallery/"
+              className="hover:text-casa-scarlet transition-colors"
+            >
+              GALLERY
+            </Link>
+            <span className="opacity-30" aria-hidden="true">
+              |
+            </span>
+            <Link
+              href="/booking/"
               className="hover:text-casa-scarlet transition-colors"
             >
               RESERVATION
@@ -94,19 +130,19 @@ const Footer = () => {
               |
             </span>
             <Link
-              href="/contact"
+              href="/blog/"
               className="hover:text-casa-scarlet transition-colors"
             >
-              CONTACT
+              BLOG
             </Link>
             <span className="opacity-30" aria-hidden="true">
               |
             </span>
             <Link
-              href="/blog"
+              href="/contact/"
               className="hover:text-casa-scarlet transition-colors"
             >
-              BLOG
+              CONTACT
             </Link>
           </nav>
 
@@ -161,7 +197,7 @@ const Footer = () => {
 
           <div className="flex flex-col items-center gap-2">
             <Link
-              href="/privacy-policy"
+              href="/privacy-policy/"
               className="text-xs font-light tracking-wider text-casa-scarlet hover:underline"
             >
               Privacy Policy
