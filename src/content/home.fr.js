@@ -17,20 +17,22 @@ export const homeContentFr = {
   jsonLd: {
     "@context": "https://schema.org",
     "@type": ["Restaurant", "LocalBusiness"],
-    "@id": "https://casalallatakerkoust.com/fr/#restaurant",
+    "@id": "https://casalallatakerkoust.com/#restaurant",
     name: siteConfig.name,
-    image: "https://casalallatakerkoust.com/casalalla-takerkoust-agafay-vibes.jpg",
+    image:
+      "https://casalallatakerkoust.com/casalalla-takerkoust-agafay-vibes.jpg",
     url: siteConfig.urls.fr,
     telephone: siteConfig.phone,
+    email: siteConfig.email,
     menu: "https://casalallatakerkoust.com/fr/menu/",
-    acceptsReservations: "True",
+    acceptsReservations: "https://casalallatakerkoust.com/fr/reservation/",
     servesCuisine: ["Marocaine", "Méditerranéenne"],
     priceRange: "$$$",
     description:
-      "Restaurant d’exception au bord du lac de Takerkoust et havre de paix près de Marrakech, offrant une cuisine marocaine et méditerranéenne raffinée face à l’Atlas.",
+      "Restaurant au bord du lac Lalla Takerkoust, piscine et hôtel rural de 9 chambres près de Marrakech, offrant une cuisine marocaine et méditerranéenne raffinée face à l’Atlas.",
     address: {
       "@type": "PostalAddress",
-      streetAddress: siteConfig.address.street,
+      streetAddress: `${siteConfig.address.street}, Route d'Amizmiz`,
       addressLocality: siteConfig.address.locality,
       addressRegion: siteConfig.address.region,
       postalCode: siteConfig.address.postalCode,
@@ -113,7 +115,8 @@ export const homeContentFr = {
         mobileClass: "object-center",
       },
       {
-        desktopSrc: "/images/destination-wedding-marrakech-lake-takerkoust.webp",
+        desktopSrc:
+          "/images/destination-wedding-marrakech-lake-takerkoust.webp",
         desktopAlt:
           "Cérémonie de mariage bohème chic au bord du lac Lalla Takerkoust près de Marrakech",
         desktopTitle: "Mariages d'exception au lac Lalla Takerkoust",
@@ -129,7 +132,8 @@ export const homeContentFr = {
         desktopAlt:
           "Espace de réception pour événements privés et séminaires d'entreprise au lac Takerkoust",
         desktopTitle: "Lieu d'événements privés au bord du lac Takerkoust",
-        mobileSrc: "/images/boho-chic-lounge-mykonos-vibe-lalla-takerkoust.webp",
+        mobileSrc:
+          "/images/boho-chic-lounge-mykonos-vibe-lalla-takerkoust.webp",
         mobileAlt:
           "Espace lounge bohème chic offrant une oasis de détente face à l'eau",
         mobileTitle: "Oasis lounge bohème chic au lac de Takerkoust",
@@ -149,10 +153,12 @@ export const homeContentFr = {
         mobileClass: "object-center",
       },
       {
-        desktopSrc: "/images/casa-lalla-takerkoust-best-restaurants-agafay.webp",
+        desktopSrc:
+          "/images/casa-lalla-takerkoust-best-restaurants-agafay.webp",
         desktopAlt:
           "Casa Lalla Takerkoust, table d'exception au bord de l'eau près du désert d'Agafay",
-        desktopTitle: "Casa Lalla : restaurant d'exception au lac de Takerkoust",
+        desktopTitle:
+          "Casa Lalla : restaurant d'exception au lac de Takerkoust",
         mobileSrc: "/images/ambiance-agafay-vibes-meilleur-restaurants.webp",
         mobileAlt:
           "Ambiance festive et chaleureuse aux inspirations du désert à Casa Lalla",
@@ -161,7 +167,8 @@ export const homeContentFr = {
         mobileClass: "object-center",
       },
       {
-        desktopSrc: "/images/hidden-gem-restaurant-marrakech-lake-takerkoust.webp",
+        desktopSrc:
+          "/images/hidden-gem-restaurant-marrakech-lake-takerkoust.webp",
         desktopAlt:
           "Jardins paysagers et terrasse panoramique de Casa Lalla Takerkoust près de Marrakech",
         desktopTitle: "Domaine et terrasse du restaurant Casa Lalla",
@@ -179,11 +186,21 @@ export const homeContentFr = {
     body: (
       <>
         Entrez dans notre paradis culinaire méditerranéen à{" "}
-        <strong className="font-medium text-casa-scarlet">CASA LALLA TAKERKOUST</strong>, une oasis paisible nichée là où la sérénité du lac rencontre les teintes dorées du désert d’Agafay. Découvrez notre havre au bord de l’eau, offrant des saveurs authentiques, des produits locaux de saison et une chaleureuse hospitalité marocaine. Que vous recherchiez un déjeuner paisible au bord du lac, un day pass ressourçant ou un dîner au coucher du soleil, nous proposons une alternative raffinée aux restaurants marocains à Marrakech, alliant gastronomie délicate et vue imprenable sur les sommets enneigés de l’Atlas.
+        <strong className="font-medium text-casa-scarlet">
+          CASA LALLA TAKERKOUST
+        </strong>
+        , une oasis paisible nichée là où la sérénité du lac rencontre les
+        teintes dorées du désert d’Agafay. Découvrez notre havre au bord de
+        l’eau, offrant des saveurs authentiques, des produits locaux de saison
+        et une chaleureuse hospitalité marocaine. Que vous recherchiez un
+        déjeuner paisible au bord du lac, un day pass ressourçant ou un dîner au
+        coucher du soleil, nous proposons une alternative raffinée aux
+        restaurants marocains à Marrakech, alliant gastronomie délicate et vue
+        imprenable sur les sommets enneigés de l’Atlas.
       </>
     ),
     image: {
-      src: "/images/boho-chic-rattan-decor-luxury-restaurant.webp",
+      src: "/images/casalalla-takerkoust-enterance.png",
       alt: "Décor en rotin bohème chic et espace de restauration lumineux à Casa Lalla Takerkoust",
       title: "Décoration intérieure bohème chic à Casa Lalla Takerkoust",
     },
@@ -194,7 +211,13 @@ export const homeContentFr = {
       "Découvrez notre restaurant signature, où l’élégance méditerranéenne rencontre la quiétude du lac",
     body: (
       <>
-        Découvrez l’harmonie parfaite entre élégance bohème et sérénité marocaine à <strong>Casa Lalla Takerkoust</strong>. Érigé face aux eaux paisibles du lac de Takerkoust, à quelques encablures de Marrakech, notre domaine accueille voyageurs et épicuriens en quête d’une douceur de vivre préservée. Loin du tumulte citadin, laissez-vous porter par les plaisirs de la table, la beauté du climat et une atmosphère inspirée des rivages méditerranéens de Formentera, Ibiza et Mykonos.
+        Découvrez l’harmonie parfaite entre élégance bohème et sérénité
+        marocaine à <strong>Casa Lalla Takerkoust</strong>. Érigé face aux eaux
+        paisibles du lac de Takerkoust, à quelques encablures de Marrakech,
+        notre domaine accueille voyageurs et épicuriens en quête d’une douceur
+        de vivre préservée. Loin du tumulte citadin, laissez-vous porter par les
+        plaisirs de la table, la beauté du climat et une atmosphère inspirée des
+        rivages méditerranéens de Formentera, Ibiza et Mykonos.
       </>
     ),
     ctaLabel: "Réservations",
@@ -234,7 +257,14 @@ export const homeContentFr = {
     subheading: "Être au bon endroit au bon moment",
     body: (
       <>
-        La table de <strong>Casa Lalla Takerkoust</strong> est une célébration vivante du terroir marocain et des richesses de la Méditerranée. Nos chefs réinterprètent avec finesse les recettes traditionnelles en privilégiant des ingrédients locaux d’une grande fraîcheur&nbsp;: pastilla croustillante au poulet aux délicates notes sucrées-salées, couscous parfumé au safran pur et poissons grillés du jour. Accompagnez votre dégustation d’une sélection soignée de vins marocains ou d’un cocktail maison au bar lounge, face aux reflets changeants de l’Atlas.
+        La table de <strong>Casa Lalla Takerkoust</strong> est une célébration
+        vivante du terroir marocain et des richesses de la Méditerranée. Nos
+        chefs réinterprètent avec finesse les recettes traditionnelles en
+        privilégiant des ingrédients locaux d’une grande fraîcheur&nbsp;:
+        pastilla croustillante au poulet aux délicates notes sucrées-salées,
+        couscous parfumé au safran pur et poissons grillés du jour. Accompagnez
+        votre dégustation d’une sélection soignée de vins marocains ou d’un
+        cocktail maison au bar lounge, face aux reflets changeants de l’Atlas.
       </>
     ),
     ctaLabel: "Réservations",
@@ -244,17 +274,27 @@ export const homeContentFr = {
     heading: "Événements Privés & Mariages d’Exception",
     paragraph1: (
       <>
-        Le panorama exceptionnel du lac et des cimes de l’Atlas offre un décor mémorable pour célébrer vos plus beaux moments. Qu’il s’agisse d’un mariage intime, d’un anniversaire élégant ou d’un événement d’entreprise, <strong>Casa Lalla Takerkoust</strong> met à votre disposition un domaine d’exception où se conjuguent harmonieusement nature sauvage et hospitalité attentionnée.
+        Le panorama exceptionnel du lac et des cimes de l’Atlas offre un décor
+        mémorable pour célébrer vos plus beaux moments. Qu’il s’agisse d’un
+        mariage intime, d’un anniversaire élégant ou d’un événement
+        d’entreprise, <strong>Casa Lalla Takerkoust</strong> met à votre
+        disposition un domaine d’exception où se conjuguent harmonieusement
+        nature sauvage et hospitalité attentionnée.
       </>
     ),
     paragraph2: (
       <>
-        Notre équipe d’organisation vous accompagne dans chaque détail&nbsp;: menus de fête personnalisés élaborés par nos chefs, scénographie soignée et ambiance lumineuse sur mesure. Partagez des instants d’émotion en toute exclusivité, portés par la quiétude du lac et la beauté des paysages marocains.
+        Notre équipe d’organisation vous accompagne dans chaque détail&nbsp;:
+        menus de fête personnalisés élaborés par nos chefs, scénographie soignée
+        et ambiance lumineuse sur mesure. Partagez des instants d’émotion en
+        toute exclusivité, portés par la quiétude du lac et la beauté des
+        paysages marocains.
       </>
     ),
     ctaLabel: "Découvrir nos événements",
     ctaLink: "/fr/private-events/",
-    ctaAria: "Découvrez les événements privés et mariages à Casa Lalla Takerkoust",
+    ctaAria:
+      "Découvrez les événements privés et mariages à Casa Lalla Takerkoust",
     image: {
       src: "/images/mediterranean-seafood-cuisine-marrakech.webp",
       alt: "Cuisine méditerranéenne gastronomique préparée pour des réceptions privées à Casa Lalla",
@@ -265,17 +305,28 @@ export const homeContentFr = {
     heading: "Aventures sur le Lac & Excursions dans le Désert",
     paragraph1: (
       <>
-        Le <strong>lac de Lalla Takerkoust</strong> est un terrain d’exploration privilégié pour les amateurs de grands espaces. Facilement accessible depuis Marrakech, plongez au cœur d’activités palpitantes&nbsp;: randonnées guidées en <strong>quad ou en buggy</strong> à travers les contreforts du Haut Atlas, sessions de jet-ski sur les eaux calmes du lac, ou promenades paisibles le long des rives à la rencontre de la faune locale.
+        Le <strong>lac de Lalla Takerkoust</strong> est un terrain d’exploration
+        privilégié pour les amateurs de grands espaces. Facilement accessible
+        depuis Marrakech, plongez au cœur d’activités palpitantes&nbsp;:
+        randonnées guidées en <strong>quad ou en buggy</strong> à travers les
+        contreforts du Haut Atlas, sessions de jet-ski sur les eaux calmes du
+        lac, ou promenades paisibles le long des rives à la rencontre de la
+        faune locale.
       </>
     ),
     paragraph2: (
       <>
-        Explorez également le <strong>désert d’Agafay</strong> tout proche lors d’excursions à cheval ou à dos de dromadaire, ou optez pour une balade à vélo reliant le désert à l’oasis du lac. Des sensations vives aux moments de contemplation, Casa Lalla est votre point de départ pour une immersion totale dans la nature.
+        Explorez également le <strong>désert d’Agafay</strong> tout proche lors
+        d’excursions à cheval ou à dos de dromadaire, ou optez pour une balade à
+        vélo reliant le désert à l’oasis du lac. Des sensations vives aux
+        moments de contemplation, Casa Lalla est votre point de départ pour une
+        immersion totale dans la nature.
       </>
     ),
     ctaLabel: "Découvrir les activités",
     ctaLink: "/fr/lalla-takerkoust-activities/",
-    ctaAria: "Découvrez les activités de plein air et excursions au lac de Takerkoust",
+    ctaAria:
+      "Découvrez les activités de plein air et excursions au lac de Takerkoust",
     image: {
       src: "/images/agafay-desert-buggy-tour-marrakech.webp",
       alt: "Excursion en buggy dans le désert d'Agafay face aux montagnes du Haut Atlas près du lac de Takerkoust",

@@ -23,15 +23,16 @@ export const homeContentEn = {
       "https://casalallatakerkoust.com/casalalla-takerkoust-agafay-vibes.jpg",
     url: siteConfig.urls.en,
     telephone: siteConfig.phone,
+    email: siteConfig.email,
     menu: "https://casalallatakerkoust.com/menu/",
-    acceptsReservations: "True",
+    acceptsReservations: "https://casalallatakerkoust.com/booking/",
     servesCuisine: ["Moroccan", "Mediterranean"],
     priceRange: "$$$",
     description:
-      "Premier lakeside restaurant and day retreat offering refined Moroccan and Mediterranean dining with panoramic Atlas Mountain views near Marrakech.",
+      "Lakefront restaurant, pool club, and 9-room rural hotel at Barrage Lalla Takerkoust near Marrakech offering refined Moroccan and Mediterranean dining with panoramic Atlas Mountain views.",
     address: {
       "@type": "PostalAddress",
-      streetAddress: siteConfig.address.street,
+      streetAddress: `${siteConfig.address.street}, Route d'Amizmiz`,
       addressLocality: siteConfig.address.locality,
       addressRegion: siteConfig.address.region,
       postalCode: siteConfig.address.postalCode,
@@ -207,7 +208,7 @@ export const homeContentEn = {
       </>
     ),
     image: {
-      src: "https://casalallatakerkoust.com/images/boho-chic-rattan-decor-luxury-restaurant.webp",
+      src: "/images/casalalla-takerkoust-enterance.png",
       alt: "Bohemian rattan decor and airy dining space at Casa Lalla Takerkoust",
       title: "Bohemian Interior Decor at Casa Lalla Takerkoust",
     },

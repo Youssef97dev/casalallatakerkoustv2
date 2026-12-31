@@ -10,6 +10,7 @@ const Hero = () => {
           title="Aventure en Quad dans le Haut Atlas & Expérience Day Club de Luxe"
           width={1500}
           height={1500}
+          priority
           className={`w-full h-full object-cover object-bottom`}
         />
       </div>
@@ -26,8 +27,8 @@ const Hero = () => {
       {/* Overlay */}
       <div className="absolute top-0 left-0 w-full h-[85%] bg-linear-to-b from-black/70 to-transparent"></div>
 
-      <div className="absolute inset-0 w-full flex justify-center text-center items-center font-lora text-white text-[24px] leading-10 italic lg:text-[40px] lg:leading-15 px-2 lg:px-0">
-        <h1>Casa Lalla Takerkoust offert des expériences uniques</h1>
+      <div className="absolute inset-0 w-full flex justify-center text-center items-center font-lora text-white text-[24px] leading-10 italic lg:text-[40px] lg:leading-15 px-4 lg:px-0">
+        <h1>Activités au Lac Lalla Takerkoust &amp; Désert d&apos;Agafay</h1>
       </div>
 
       <div className="absolute bottom-24 left-1/2 transform -translate-x-1/2 text-white z-40">

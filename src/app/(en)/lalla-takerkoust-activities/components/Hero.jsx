@@ -10,6 +10,7 @@ const Hero = () => {
           title="High Atlas Mountains Quad Adventure & Luxury Day Club Experience"
           width={1500}
           height={1500}
+          priority
           className={`w-full h-full object-cover object-bottom`}
         />
       </div>
@@ -26,8 +27,8 @@ const Hero = () => {
       {/* Overlay */}
       <div className="absolute top-0 left-0 w-full h-[85%] bg-linear-to-b from-black/70 to-transparent"></div>
 
-      <div className="absolute inset-0 w-full flex justify-center text-center items-center font-canela text-white text-[38px] leading-10 lg:text-[40px] lg:leading-15 px-2 lg:px-0">
-        <h1>Casa Lalla producing unique member experiences</h1>
+      <div className="absolute inset-0 w-full flex justify-center text-center items-center font-canela text-white text-[38px] leading-10 lg:text-[40px] lg:leading-15 px-4 lg:px-0">
+        <h1>Outdoor Activities at Lake Lalla Takerkoust &amp; Agafay</h1>
       </div>
 
       <div className="absolute bottom-24 left-1/2 transform -translate-x-1/2 text-white z-40">

@@ -36,8 +36,8 @@ export const siteConfig = {
   },
   // Unified single source of truth for operating hours across all pages
   hours: {
-    opens: "13:00",
-    closes: "17:00",
+    opens: "12:30",
+    closes: "19:30",
     daysEn: "Open everyday",
     daysFr: "Ouvert tous les jours",
     formattedEn: "12:30 PM – 7:30 PM",

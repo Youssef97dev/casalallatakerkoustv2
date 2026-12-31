@@ -18,7 +18,7 @@ export default function Hero() {
             viewport={{ once: true }}
           >
             <span className="uppercase tracking-[6px] text-sm text-[#A58D6A]">
-              Rural Hotel
+              Hôtel Rural
             </span>
 
             <h1 className="mt-6 text-6xl lg:text-7xl leading-tight font-serif text-[#2D241C]">
@@ -38,14 +38,14 @@ export default function Hero() {
 
             <div className="flex gap-5 mt-14">
               <Link
-                href="/fr/rural-hotel/booking"
+                href="/fr/rural-hotel/booking/"
                 className="bg-[#2D241C] text-white px-8 py-4 rounded-full hover:bg-[#A58D6A] duration-300"
               >
                 Réservez votre séjour
               </Link>
 
               <Link
-                href="/fr/gallery"
+                href="/fr/gallery/"
                 className="border border-[#2D241C] px-8 py-4 rounded-full hover:bg-[#2D241C] hover:text-white duration-300"
               >
                 Découvrir

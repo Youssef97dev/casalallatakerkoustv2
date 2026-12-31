@@ -8,7 +8,7 @@ const Hero = () => {
           src="/images/mykonos-style-architecture-marrakech-lake.webp"
           alt="Superbe architecture de style Mykonos dans notre oasis et day club de luxe surplombant le lac Takerkoust près de Marrakech"
           title="Architecture de Style Mykonos et Oasis de Luxe au Lac Takerkoust"
-          loading="lazy"
+          priority
           width={1500}
           height={1500}
           className={`w-full h-full object-cover object-[50%_75%]`}
@@ -19,7 +19,7 @@ const Hero = () => {
           src="/images/destination-wedding-marrakech-lake-takerkoust.webp"
           alt="Élégant lieu de mariage de destination boho-chic offrant une ambiance de luxe d'Ibiza au lac Lalla Takerkoust près du désert d'Agafay"
           title="Mariage de Destination de Luxe avec Ambiance Ibiza au Lac Takerkoust"
-          loading="lazy"
+          priority
           width={1500}
           height={1500}
           className={`w-full h-full object-cover object-[15%_50%]`}
@@ -29,7 +29,7 @@ const Hero = () => {
       <div className="absolute top-0 left-0 w-full h-[85%] bg-linear-to-b from-black/70 to-transparent"></div>
 
       <div className="absolute inset-0 w-full flex justify-center text-center items-center font-lora text-white text-[24px] italic leading-10 lg:text-[40px] lg:leading-15 px-5 lg:px-0">
-        <h1>Espaces Événementiels à Lalla Takerkoust</h1>
+        <h1>Mariages &amp; Événements Privés au Lac Lalla Takerkoust</h1>
       </div>
 
       <div className="absolute bottom-24 left-1/2 transform -translate-x-1/2 text-white z-40">

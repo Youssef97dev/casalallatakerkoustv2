@@ -7,12 +7,12 @@ const Content = () => {
       id="activities"
       className="grid grid-cols-1 gap-3 pt-32 pb-12 text-center"
     >
-      <h1 className="font-lora text-[25px] italic leading-9.5 text-casa-black mx-8 lg:mx-56">
-        {`Une destination unique pour l’aventure et la détente au bord du lac Lalla Takerkoust.`}
-      </h1>
-      <h2 className="mt-4 font-lora italic text-[20px] leading-6.25 text-casa-black">
-        Activités à Casa Lalla Takerkoust
+      <h2 className="font-lora text-[25px] italic leading-9.5 text-casa-black mx-8 lg:mx-56">
+        {`Une destination unique pour l’aventure et la détente au bord du lac Lalla Takerkoust`}
       </h2>
+      <h3 className="mt-4 font-lora italic text-[20px] leading-6.25 text-casa-black">
+        Excursions autour de Casa Lalla Takerkoust
+      </h3>
       <div className="grid grid-cols-1 md:grid-cols-[1fr_2fr_1fr] gap-8 px-3 lg:px-14 10 mt-8">
         <div className="w-full flex flex-col justify-start items-start gap-24">
           <Image

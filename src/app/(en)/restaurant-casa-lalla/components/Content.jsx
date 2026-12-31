@@ -5,103 +5,71 @@ const Content = () => {
   return (
     <section
       id="our-philosophy"
-      className="w-full flex flex-col justify-center items-center gap-4 py-24 lg:py-32 px-5 lg:px-80 text-center"
+      className="w-full flex flex-col justify-center items-center gap-4 py-20 lg:py-28 px-5 lg:px-80 text-center"
     >
-      <h1 className="font-canela text-[35px] leading-10.5 text-casa-black">
-        CASA LALLA TAKERKOUST: A Culinary Voyage in The Heart of The Region
-      </h1>
+      <h2 className="font-canela text-[35px] leading-10.5 text-casa-black">
+        Casa Lalla Takerkoust: Lakefront Moroccan &amp; Mediterranean Dining
+      </h2>
 
-      <p className="text-[15px] leading-[25.5px] italic font-light text-casa-black mt-8 px-0 lg:px-14 text-justify">
-        Discover{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          Marrakech best of
+      <p className="text-[15px] leading-[25.5px] font-light text-casa-black mt-6 px-0 lg:px-14 text-justify">
+        Set directly along the shores of{" "}
+        <strong className="font-medium text-casa-scarlet">
+          Barrage Lalla Takerkoust
         </strong>{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          restaurants
-        </strong>{" "}
-        just a short drive from the city center.{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          Casa Lalla Takerkoust
-        </strong>{" "}
-        invites you on a voyage through the rich culinary culture and vibrant
-        flavors of the Mediterranean, set against the breathtaking backdrop of
-        the Atlas Mountains.
+        on the Route d&apos;Amizmiz, 35 to 40 minutes south of Marrakech,{" "}
+        <strong className="font-medium">Casa Lalla Takerkoust</strong> brings
+        together traditional Moroccan recipes and fresh Mediterranean flavors
+        against the dramatic backdrop of the High Atlas Mountains.
       </p>
-      <h2 className="font-canela text-[25px] leading-[32.5px] text-casa-black italic">
-        A Unique Dining Destination on Lake Takerkoust
+
+      <h2 className="font-canela text-[25px] leading-[32.5px] text-casa-black italic mt-4">
+        Seasonal Cuisine Overlooking Lake Lalla Takerkoust
       </h2>
-      <p className="text-[15px] leading-[25.5px] italic font-light text-casa-black px-0 lg:px-14 text-justify">
-        Located in the scenic area of Barrage Lalla Takerkoust, our restaurant
-        is a unique and upscale dining destination. We offer a mouth-watering
-        menu that blends{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          traditional Moroccan
-        </strong>{" "}
-        dishes with refined international cuisine. Whether you are looking for{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          top Morrocan restaurants
-        </strong>{" "}
-        or a Mediterranean escape, we serve it all in a relaxed and stylish
-        setting.
+      <p className="text-[15px] leading-[25.5px] font-light text-casa-black px-0 lg:px-14 text-justify">
+        Our kitchen works with fresh, locally sourced produce to prepare
+        elevated Moroccan classics and coastal Mediterranean plates: fragrant
+        saffron-infused couscous, artisanal chicken pastilla, slow-cooked
+        tagines, crisp seasonal salads, and grilled seafood. Every dish is
+        crafted for an unhurried lakeside lunch away from the bustle of the
+        city.
       </p>
-      <h2 className="font-canela text-[25px] leading-[32.5px] text-casa-black italic">
-        The Best Terrace for Agafay Vibes and Desert Views
+
+      <h2 className="font-canela text-[25px] leading-[32.5px] text-casa-black italic mt-4">
+        Panoramic Lake Terrace &amp; Refined Indoor Dining Room
       </h2>
-      <p className="text-[15px] leading-[25.5px] italic font-light text-casa-black px-0 lg:px-14 text-justify">
-        Escape the city bustle and immerse yourself in authentic{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          Agafay vibes
-        </strong>
-        . Our expansive{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          terrace
-        </strong>{" "}
-        offers panoramic views of the shimmering{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          Lake Takerkoust
-        </strong>{" "}
-        and the surrounding{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          desert
-        </strong>{" "}
-        landscape, making it the perfect backdrop for a{" "}
-        <strong>sunny lunch</strong> or a <strong>romantic dinner</strong>.
+      <p className="text-[15px] leading-[25.5px] font-light text-casa-black px-0 lg:px-14 text-justify">
+        Enjoy sunlit dining on our expansive waterfront terrace overlooking the
+        shimmering reservoir and the neighboring{" "}
+        <strong className="font-medium">Agafay Desert</strong> foothills, or
+        settle into our refined indoor dining room on cooler afternoons. Open
+        daily from 1:00 PM to 5:00 PM for lunch, with morning poolside day-pass
+        arrivals from 11:00 AM and evening dinners arranged on request.
       </p>
-      <p className="text-[15px] leading-[25.5px] italic font-light text-casa-black px-0 lg:px-14 text-justify">
-        With a focus on fresh, locally sourced ingredients, Casa Lalla offers an
-        authentic culinary experience that rivals the{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          best restaurants in Marrakech
-        </strong>
-        . Our chefs showcase the {"region's"} finest flavors, ensuring every
-        dish is a celebration of taste.
-      </p>
-      <h2 className="font-canela text-[25px] leading-[32.5px] text-casa-black italic">
-        Lounge Bar and Sophisticated Atmosphere
+
+      <h2 className="font-canela text-[25px] leading-[32.5px] text-casa-black italic mt-4">
+        Licensed Lounge Bar &amp; Sunset Cocktails
       </h2>
-      <p className="text-[15px] leading-[25.5px] italic font-light text-casa-black px-0 lg:px-14 text-justify">
-        As a lounge bar,{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          Casa Lalla Takerkoust
-        </strong>{" "}
-        is the perfect spot to unwind with friends, family, or colleagues. Enjoy
-        our wide selection of carefully crafted{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          cocktails
-        </strong>
-        , premium wines, and other beverages. If you are searching for{" "}
-        <strong className="text-casa-scarlet underline underline-offset-[5px] decoration-[0.5px]">
-          restaurants marocain marrakech
-        </strong>{" "}
-        that offer both sophisticated dining and a welcoming atmosphere, look no
-        further.
+      <p className="text-[15px] leading-[25.5px] font-light text-casa-black px-0 lg:px-14 text-justify">
+        Unwind with friends, family, or colleagues at our open-air lounge bar.
+        Pair your meal with curated Moroccan and international wines, chilled
+        beer, handcrafted sunset cocktails, or fresh mocktails as golden hour
+        settles over the lake.
       </p>
-      <Link
-        href="/booking"
-        className={`mt-5 tracking-[0.2em] text-[11px] font-medium uppercase py-2.5 px-4 transition-all duration-300 ease-in-out border-2 border-casa-scarlet text-casa-scarlet hover:bg-casa-scarlet hover:text-casa-background rounded-full`}
-      >
-        Reservations
-      </Link>
+
+      <div className="mt-6 flex flex-wrap justify-center items-center gap-4">
+        <Link
+          href="/booking/"
+          className="tracking-[0.2em] text-[11px] font-medium uppercase py-2.5 px-6 transition-all duration-300 ease-in-out border-2 border-casa-scarlet bg-casa-scarlet text-casa-background hover:bg-transparent hover:text-casa-scarlet rounded-full"
+        >
+          Book a Table
+        </Link>
+        <Link
+          href="/menu/"
+          className="tracking-[0.2em] text-[11px] font-medium uppercase py-2.5 px-6 transition-all duration-300 ease-in-out border-2 border-casa-scarlet text-casa-scarlet hover:bg-casa-scarlet hover:text-casa-background rounded-full"
+        >
+          View Menu
+        </Link>
+      </div>
     </section>
   );
 };
