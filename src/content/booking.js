@@ -230,21 +230,20 @@ export const bookingContent = {
         { value: "Standard - Lake view", label: "Standard Room — Lake View" },
       ],
       restaurantSlots: [
+        { value: "12:30", label: "12:30 PM — Lunch" },
         { value: "13:00", label: "1:00 PM — Lunch" },
         { value: "13:30", label: "1:30 PM — Lunch" },
         { value: "14:00", label: "2:00 PM — Lunch" },
-        { value: "14:30", label: "2:30 PM — Late Lunch" },
+        { value: "14:30", label: "2:30 PM — Lunch" },
         { value: "15:00", label: "3:00 PM — Late Lunch" },
-        { value: "15:30", label: "3:30 PM — Afternoon Table" },
-        { value: "16:00", label: "4:00 PM — Golden Hour" },
-        {
-          value: "19:00 (Dinner on request)",
-          label: "7:00 PM — Dinner (on request)",
-        },
-        {
-          value: "20:00 (Dinner on request)",
-          label: "8:00 PM — Dinner (on request)",
-        },
+        { value: "15:30", label: "3:30 PM — Late Lunch" },
+        { value: "16:00", label: "4:00 PM — Afternoon Table" },
+        { value: "16:30", label: "4:30 PM — Golden Hour" },
+        { value: "17:00", label: "5:00 PM — Golden Hour" },
+        { value: "17:30", label: "5:30 PM — Sunset" },
+        { value: "18:00", label: "6:00 PM — Sunset" },
+        { value: "18:30", label: "6:30 PM — Dinner" },
+        { value: "19:00", label: "7:00 PM — Dinner" },
       ],
       dayPassSlots: [
         {
@@ -386,8 +385,7 @@ export const bookingContent = {
         {
           src: "https://casalallatakerkoust.com/images/casa-lalla-takerkoust-table-setting-overhead-marrakech.webp",
           alt: "Vue plongeante sur une table en bois dressée pour le déjeuner avec chaises en osier sous un auvent vert sauge à Casa Lalla Takerkoust",
-          title:
-            "Casa Lalla Takerkoust — Art de la Table Raffiné en Plein Air",
+          title: "Casa Lalla Takerkoust — Art de la Table Raffiné en Plein Air",
           caption:
             "Une élégance méditerranéenne décontractée dans chaque détail de notre table en plein air",
         },
@@ -452,21 +450,20 @@ export const bookingContent = {
         },
       ],
       restaurantSlots: [
+        { value: "12:30", label: "12h30 — Déjeuner" },
         { value: "13:00", label: "13h00 — Déjeuner" },
         { value: "13:30", label: "13h30 — Déjeuner" },
         { value: "14:00", label: "14h00 — Déjeuner" },
-        { value: "14:30", label: "14h30 — Déjeuner tardif" },
+        { value: "14:30", label: "14h30 — Déjeuner" },
         { value: "15:00", label: "15h00 — Déjeuner tardif" },
-        { value: "15:30", label: "15h30 — Table d'après-midi" },
-        { value: "16:00", label: "16h00 — Fin d'après-midi" },
-        {
-          value: "19:00 (Dîner sur demande)",
-          label: "19h00 — Dîner (sur demande)",
-        },
-        {
-          value: "20:00 (Dîner sur demande)",
-          label: "20h00 — Dîner (sur demande)",
-        },
+        { value: "15:30", label: "15h30 — Déjeuner tardif" },
+        { value: "16:00", label: "16h00 — Table de l'après-midi" },
+        { value: "16:30", label: "16h30 — Heure dorée" },
+        { value: "17:00", label: "17h00 — Heure dorée" },
+        { value: "17:30", label: "17h30 — Coucher de soleil" },
+        { value: "18:00", label: "18h00 — Coucher de soleil" },
+        { value: "18:30", label: "18h30 — Dîner" },
+        { value: "19:00", label: "19h00 — Dîner" },
       ],
       dayPassSlots: [
         { value: "11:00 - 12:00", label: "11h00 – 12h00 (Arrivée matinale)" },

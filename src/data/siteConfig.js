@@ -40,8 +40,8 @@ export const siteConfig = {
     closes: "17:00",
     daysEn: "Open everyday",
     daysFr: "Ouvert tous les jours",
-    formattedEn: "1:00 PM – 5:00 PM",
-    formattedFr: "13h00 – 17h00",
+    formattedEn: "12:30 PM – 7:30 PM",
+    formattedFr: "12h30 – 19h30",
   },
   urls: {
     en: "https://casalallatakerkoust.com/",
